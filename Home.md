@@ -24,7 +24,7 @@ Las razones por las que se ha optado por este modelo serán las siguientes:
 
 **Entregas rápidas y continuas** - las entregas de prácticas se realizan cada semana o cada 2 semanas. Con Scrum dispondremos de una agilidad extra a la hora de realizar los entregables necesarios.
 
-**Feedback temprano y continuo - ** Scrum puede ayudar a la hora de obtención de feedback y corrección de errores gracias a las reuniones semanales de los interesados (tanto de GPS como  de ASEE).
+**Feedback temprano y continuo**  - Scrum puede ayudar a la hora de obtención de feedback y corrección de errores gracias a las reuniones semanales de los interesados (tanto de GPS como  de ASEE).
 
 **Mejora continua del equipo** - gracias a la retrospectiva del sprint, la inexperiencia del equipo se puede suplir gracias a esta mejora continua.
 
@@ -72,7 +72,7 @@ Los requisitos se definen como historias de usuario para garantizar que el desar
 ### Requisitos épicos
 Como usuario, quiero poder gestionar mi perfil para tener control sobre mis datos personales.
 
-**Historias de usuario(TOTAL DE HORAS: 14)**
+ **Historias de usuario(TOTAL DE HORAS: 14)**
 
 -Como usuario me gustaría poder registrarme para tener un perfil único que pueda personalizar. **HU01**
 
