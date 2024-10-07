@@ -1,3 +1,28 @@
+# Índice
+Definición de la empresa de desarrollo software.
+	
+Definición del equipo de trabajo y roles
+	
+Identificación del modelo del proceso de desarrollo a seguir.	
+
+Definición del proceso de desarrollo.
+	
+Definición de la idea o producto a desarrollar.	
+
+Definición de los requisitos.	
+
+Requisitos épicos
+	
+Priorización y estimación horas-esfuerzo
+	
+Bolsa extra de HU
+	
+HU excluidas
+	
+	
+
+
+
 # Definición de la empresa de desarrollo software.
 
 Se busca innovar en el sector de las plataformas streaming implementando las últimas tendencias y herramientas en los proyectos. 
@@ -155,7 +180,7 @@ Para cada miembro del equipo, se calcula cuántas horas diarias puede dedicar al
 
 Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada sprint dedicadas al proyecto sera 40,5 horas
 
-# BOLSA EXTRA DE HU
+# Bolsa extra de HU
 
 1. Como usuario quisiera elegir la suscripción que más me beneficie y poder pagar mensual o anualmente con tarjeta de crédito o paypal.
  
@@ -183,7 +208,7 @@ Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada 
 
 13. Como usuario me gustaría poder ver las recomendaciones de otros usuarios.
 
-EXCLUIDOS
+HU excluidas
 1. Como desarrollador querría acceder a todas las estadísticas de los usuarios y página web para saber cómo mejorarla en un futuro. 
 
 2. Como empresa quiero que si existe un contrato con algún creador de contenido, su contenido se recomiende más en la página de inicio. 
