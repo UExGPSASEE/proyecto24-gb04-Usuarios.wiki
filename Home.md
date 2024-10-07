@@ -154,3 +154,38 @@ Para cada miembro del equipo, se calcula cuántas horas diarias puede dedicar al
 ![image](https://github.com/user-attachments/assets/d14f1c12-d7c8-410c-8ce7-8568733f7512)
 
 Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada sprint dedicadas al proyecto sera 40,5 horas
+
+# BOLSA EXTRA DE HU
+
+1. Como usuario quisiera elegir la suscripción que más me beneficie y poder pagar mensual o anualmente con tarjeta de crédito o paypal.
+ 
+2. Como usuario me gustaría poder ver la opinión y puntuación de otros usuarios.
+
+3. Como usuario quisiera crear listas de reproducción con mis vídeos favoritos para poder verlos cuando quiera. 
+
+4. Como usuario querría algún plan para compartir cuenta con familiares o amigos y poder ahorrar dinero.
+
+5. Como usuario me gustaría que hubiese un perfil para niños con control parental. 
+
+6. Como usuario me gustaría poder aportar opiniones para mejorar la página web, teniendo en ésta un buzón de sugerencias o la posibilidad de poder contactar con la empresa. 
+
+7. Como usuario, en el caso de que haya la posibilidad de compartir cuenta, querría que se pudiesen crear varios perfiles en la misma cuenta, además de poder gestionar estos perfiles. 
+  
+8. Como usuario quisiera que, si no termino de ver un vídeo, en la pantalla de inicio se muestre ese vídeo y cuando haga clic en él pueda ir al minuto en el que lo dejé de ver.
+
+9. Como usuario me gustaría acceder a mis estadísticas para consultar las visualizaciones del contenido y retención de personal.
+
+10. Como usuario me gustaría poder recuperar mi cuenta si la elimino en algún momento.
+
+11. Como usuario me gustaría poder descargarme los videos para poder verlos cuando no tenga conexión a internet.
+
+12. Como usuario me gustaría poder elegir a la hora que subo un video.
+
+13. Como usuario me gustaría poder ver las recomendaciones de otros usuarios.
+
+EXCLUIDOS
+1. Como desarrollador querría acceder a todas las estadísticas de los usuarios y página web para saber cómo mejorarla en un futuro. 
+
+2. Como empresa quiero que si existe un contrato con algún creador de contenido, su contenido se recomiende más en la página de inicio. 
+
+3. Como desarrollador me gustaría tener enlace con acceso a una base de datos externa.
