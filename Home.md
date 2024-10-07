@@ -38,7 +38,7 @@ Como se ha mencionado anteriormente se elegirá la opción de Scrum como modelo 
 
 **-Reuniones diarias:** Dado que las reuniones no pueden ser diarias debido a la carga de trabajo de otras asignaturas, serán cada dos o tres días. En estas se definirán los objetivos y tareas de la sesión diaria.
 
-**-Revisión del sprint: ** al finalizar cada sprint el equipo tendrá una reunión para revisar el trabajo realizado. 
+-**Revisión del sprint:**  al finalizar cada sprint el equipo tendrá una reunión para revisar el trabajo realizado. 
 
 **-Retrospectiva del sprint:** después de la revisión del sprint el equipo se reunirá para discutir lo que funcionó bien y lo que se puede mejorar. 
 
@@ -127,3 +127,13 @@ Historias de usuario(TOTAL DE HORAS: 9)
 -Como administrador me gustaría gestionar los perfiles de usuarios para mantener la seguridad y el orden en la plataforma. **HU08**
 
 -Como administrador me gustaría gestionar los comentarios para asegurar que el contenido sea adecuado y cumpla con las normas de la plataforma. **HU09**
+
+# Priorización y estimación horas-esfuerzo
+
+La priorización es el proceso mediante el cual se organiza el Product Backlog para determinar el orden en que se trabajarán las historias de usuario o tareas. En Scrum, la responsabilidad de priorizar el backlog recae en el Product Owner. El equipo de desarrollo trabaja mediante sprints, por lo que es fundamental que el trabajo más importante se realice primero. 
+
+En cuanto a la estimación, es el proceso de asignar un valor relativo o absoluto a las historias de usuario para determinar cuanto esfuerzo o tiempo se requerirá para ser completadas. El objetivo es ayudar al equipo a planificar cuantas historias de usuarios pueden incluir en cada sprint
+
+Para ello se va a realizar una tabla donde se especifique la prioridad, la hora/esfuerzo de cada historia de usuario y el sprint en el que se va a llevar a cabo.
+![TABLA](https://github.com/user-attachments/assets/e51c8a05-1838-4014-a832-4015b7c2e19d)
+
