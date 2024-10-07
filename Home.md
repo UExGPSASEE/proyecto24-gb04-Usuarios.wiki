@@ -95,7 +95,7 @@ La personalización y las recomendaciones avanzadas se basarán en:
 Los requisitos se definen como historias de usuario para garantizar que el desarrollo del producto esté centrado en las necesidades y expectativas del usuario final.
 
 ### Requisitos épicos
-1. Como usuario, quiero poder gestionar mi perfil para tener control sobre mis datos personales.
+**1. Como usuario, quiero poder gestionar mi perfil para tener control sobre mis datos personales.**
 
  **Historias de usuario(TOTAL DE HORAS: 14)**
 
@@ -105,9 +105,9 @@ Los requisitos se definen como historias de usuario para garantizar que el desar
 
 -Como usuario me gustaría seguir a otros perfiles para visualizar diferentes tipos de contenido. **HU06**
 
-2. Como usuario, quiero poder gestionar mi cuenta para tener control sobre las publicaciones que hago.
+**2. Como usuario, quiero poder gestionar mi cuenta para tener control sobre las publicaciones que hago.**
 
-Historias de usuario (TOTAL DE HORAS: 29)
+**Historias de usuario (TOTAL DE HORAS: 29**)
 
 -Como usuario me gustaría poder subir videos a mi perfil. **HU03**
 
@@ -123,9 +123,9 @@ Historias de usuario (TOTAL DE HORAS: 29)
 
 -Como usuario me gustaría ver los comentarios que tiene el vídeo. **HU16**
 
-3. Como usuario quiero que la plataforma me ofrezca recomendaciones y  transparencia en cuanto a los datos de los videos.
+**3. Como usuario quiero que la plataforma me ofrezca recomendaciones y  transparencia en cuanto a los datos de los videos.**
 
-Historias de usuario(TOTAL DE HORAS: 30)
+**Historias de usuario(TOTAL DE HORAS: 30)**
  
 -Como usuario quiero poder utilizar un motor de búsqueda para poder buscar contenidos por su título. **HU20**
 
@@ -143,9 +143,9 @@ Historias de usuario(TOTAL DE HORAS: 30)
 
 -Como usuario me gustaría poder ver las visualizaciones que tiene el vídeo. **HU13**
 
-4. Como administrador, me gustaría poder llevar a cabo una moderación de videos, usuarios y comentarios para un correcto uso de la plataforma.
+**4. Como administrador, me gustaría poder llevar a cabo una moderación de videos, usuarios y comentarios para un correcto uso de la plataforma.**
 
-Historias de usuario(TOTAL DE HORAS: 9)
+**Historias de usuario(TOTAL DE HORAS: 9)**
 
 -Como administrador me gustaría gestionar los vídeos publicados para asegurar el cumplimiento de las políticas de la plataforma.  **HU07**
 
@@ -160,6 +160,7 @@ La priorización es el proceso mediante el cual se organiza el Product Backlog p
 En cuanto a la estimación, es el proceso de asignar un valor relativo o absoluto a las historias de usuario para determinar cuanto esfuerzo o tiempo se requerirá para ser completadas. El objetivo es ayudar al equipo a planificar cuantas historias de usuarios pueden incluir en cada sprint
 
 Para ello se va a realizar una tabla donde se especifique la prioridad, la hora/esfuerzo de cada historia de usuario y el sprint en el que se va a llevar a cabo.
+
 ![TABLA](https://github.com/user-attachments/assets/e51c8a05-1838-4014-a832-4015b7c2e19d)
 
 El total de horas de esfuerzo que se requieren para implementar las historias de usuario es de 82 horas.
