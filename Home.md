@@ -137,3 +137,20 @@ En cuanto a la estimación, es el proceso de asignar un valor relativo o absolut
 Para ello se va a realizar una tabla donde se especifique la prioridad, la hora/esfuerzo de cada historia de usuario y el sprint en el que se va a llevar a cabo.
 ![TABLA](https://github.com/user-attachments/assets/e51c8a05-1838-4014-a832-4015b7c2e19d)
 
+El total de horas de esfuerzo que se requieren para implementar las historias de usuario es de 82 horas.
+
+# Cálculo el esfuerzo del equipo
+
+Es importante considerar la disponibilidad de cada miembro del equipo. No siempre estarán disponibles el 100% del tiempo debido a factores como:
+
+-Días de clase.
+
+-Tiempo dedicado a reuniones de Scrum (Daily Scrum, Retrospectiva, Planificación, Refinamientos).
+
+-Tiempo de ocio y  tiempo de uso personal.
+
+Para cada miembro del equipo, se calcula cuántas horas diarias puede dedicar al trabajo efectivo durante el sprint teniendo en cuenta que por cada sprint se va a trabajar 3 días.
+
+![image](https://github.com/user-attachments/assets/d14f1c12-d7c8-410c-8ce7-8568733f7512)
+
+Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada sprint dedicadas al proyecto sera 40,5 horas
