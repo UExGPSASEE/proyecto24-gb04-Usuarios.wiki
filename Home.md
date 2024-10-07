@@ -192,6 +192,8 @@ Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada 
 
 # Bolsa extra de HU
 
+Una bolsa extra de historias de usuario es un conjunto adicional de historias de usuario que se tienen preparadas en un proyecto ágil pero que no forman parte del alcance inmediato del sprint actual. Se utilizan como respaldo en caso de que el equipo termine las tareas planificadas antes de tiempo. Estas historias de usuario suelen estar bien definidas y listas para ser trabajadas, lo que permite al equipo mantener la productividad sin esperar a la siguiente planificación.
+
 1. Como usuario quisiera elegir la suscripción que más me beneficie y poder pagar mensual o anualmente con tarjeta de crédito o paypal.
  
 2. Como usuario me gustaría poder ver la opinión y puntuación de otros usuarios.
