@@ -70,7 +70,7 @@ La personalización y las recomendaciones avanzadas se basarán en:
 Los requisitos se definen como historias de usuario para garantizar que el desarrollo del producto esté centrado en las necesidades y expectativas del usuario final.
 
 ### Requisitos épicos
-Como usuario, quiero poder gestionar mi perfil para tener control sobre mis datos personales.
+1. Como usuario, quiero poder gestionar mi perfil para tener control sobre mis datos personales.
 
  **Historias de usuario(TOTAL DE HORAS: 14)**
 
@@ -80,3 +80,50 @@ Como usuario, quiero poder gestionar mi perfil para tener control sobre mis dato
 
 -Como usuario me gustaría seguir a otros perfiles para visualizar diferentes tipos de contenido. **HU06**
 
+2. Como usuario, quiero poder gestionar mi cuenta para tener control sobre las publicaciones que hago.
+
+Historias de usuario (TOTAL DE HORAS: 29)
+
+-Como usuario me gustaría poder subir videos a mi perfil. **HU03**
+
+-Como usuario me gustaría tener la posibilidad de visualizar cualquier tipo de contenido. **HU02**
+
+-Como usuario me gustaría poder escribir comentarios. **HU04**
+
+-Como usuario quiero dar me  gusta sobre los vídeos que visualice. **HU19**
+
+-Como usuario  me gustaría previsualizar el contenido para decidir si consumirlo. **HU05**
+
+-Como usuario quiero poder editar los datos de un video que he subido. **HU18**
+
+-Como usuario me gustaría ver los comentarios que tiene el vídeo. **HU16**
+
+3. Como usuario quiero que la plataforma me ofrezca recomendaciones y  transparencia en cuanto a los datos de los videos.
+
+Historias de usuario(TOTAL DE HORAS: 30)
+ 
+-Como usuario quiero poder utilizar un motor de búsqueda para poder buscar contenidos por su título. **HU20**
+
+-Como usuario, me gustaría que el sistema me recomendara videos basados en mi historial de visualizaciones, para facilitarme descubrir contenido nuevo. **HU17**
+
+-Como usuario querría que en la pantalla de inicio aparezca un top de los vídeos más vistos del mes/semana  y poder personalizar ese top según el país o el continente. **HU10**
+
+-Como usuario me gustaría que apareciesen los vídeos ordenados por género. **HU14**
+
+-Como usuario me gustaría ver mi historial de vídeos visualizados para poder encontrar de forma sencilla vídeos que he visto anteriormente. **HU12**
+
+-Como usuario me gustaría que en la página de inicio apareciesen recomendaciones según los vídeos que haya visualizado. HU11
+
+-Como usuario me gustaría poder ver los me gustas que tiene el vídeo. **HU15**
+
+-Como usuario me gustaría poder ver las visualizaciones que tiene el vídeo. **HU13**
+
+4. Como administrador, me gustaría poder llevar a cabo una moderación de videos, usuarios y comentarios para un correcto uso de la plataforma.
+
+Historias de usuario(TOTAL DE HORAS: 9)
+
+-Como administrador me gustaría gestionar los vídeos publicados para asegurar el cumplimiento de las políticas de la plataforma.  **HU07**
+
+-Como administrador me gustaría gestionar los perfiles de usuarios para mantener la seguridad y el orden en la plataforma. **HU08**
+
+-Como administrador me gustaría gestionar los comentarios para asegurar que el contenido sea adecuado y cumpla con las normas de la plataforma. **HU09**
