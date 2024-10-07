@@ -92,7 +92,16 @@ La personalización y las recomendaciones avanzadas se basarán en:
 **-Listas de Reproducción Automatizada:** Se podrían crear listas de reproducción automáticas según el tipo de contenido que consume el usuario, agrupadas por tema, género etc.
 
 # Definición de los requisitos. 
-Los requisitos se definen como historias de usuario para garantizar que el desarrollo del producto esté centrado en las necesidades y expectativas del usuario final.
+Los requisitos se definen como historias de usuario para garantizar que el desarrollo del producto esté centrado en las necesidades y expectativas del usuario final. Las razones por las que se ha elegido optar por la definición de los requisitos de esta forma son:
+
+-Estas historias de usuario están especificadas  desde la perspectiva del usuario lo que permite al equipo de desarrollo hacer el enfoque con un valor real. 
+
+-Las historias de usuario permiten que los requisitos evolucionen a lo largo del proyecto, adaptándose a los cambios de prioridades o necesidades del cliente.
+
+-En scrum, el Producto Backlog está compuesto por un conjunto de historias de usuario que el Producto Owner puede priorizar. Esto facilita que el enfoque vaya dirigido en las funcionalidades que son más importantes para el negocio.
+
+-En resumen, las historias de usuario en Scrum permiten priorizar y planificar el trabajo de manera ágil, asegurando que cada entrega incremente el valor del producto mientras se adaptan a las necesidades cambiantes del usuario final
+
 
 ### Requisitos épicos
 **1. Como usuario, quiero poder gestionar mi perfil para tener control sobre mis datos personales.**
@@ -157,7 +166,7 @@ Los requisitos se definen como historias de usuario para garantizar que el desar
 
 La priorización es el proceso mediante el cual se organiza el Product Backlog para determinar el orden en que se trabajarán las historias de usuario o tareas. En Scrum, la responsabilidad de priorizar el backlog recae en el Product Owner. El equipo de desarrollo trabaja mediante sprints, por lo que es fundamental que el trabajo más importante se realice primero. 
 
-En cuanto a la estimación, es el proceso de asignar un valor relativo o absoluto a las historias de usuario para determinar cuanto esfuerzo o tiempo se requerirá para ser completadas. El objetivo es ayudar al equipo a planificar cuantas historias de usuarios pueden incluir en cada sprint
+En cuanto a la estimación, es el proceso de asignar un valor relativo o absoluto a las historias de usuario para determinar cuanto esfuerzo o tiempo se requerirá para ser completadas. El objetivo es ayudar al equipo a planificar cuantas historias de usuarios pueden incluir en cada sprint.
 
 Para ello se va a realizar una tabla donde se especifique la prioridad, la hora/esfuerzo de cada historia de usuario y el sprint en el que se va a llevar a cabo.
 
@@ -173,7 +182,7 @@ Es importante considerar la disponibilidad de cada miembro del equipo. No siempr
 
 -Tiempo dedicado a reuniones de Scrum (Daily Scrum, Retrospectiva, Planificación, Refinamientos).
 
--Tiempo de ocio y  tiempo de uso personal.
+-Tiempo de ocio y tiempo de uso personal.
 
 Para cada miembro del equipo, se calcula cuántas horas diarias puede dedicar al trabajo efectivo durante el sprint teniendo en cuenta que por cada sprint se va a trabajar 3 días.
 
@@ -210,6 +219,13 @@ Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada 
 13. Como usuario me gustaría poder ver las recomendaciones de otros usuarios.
 
 HU excluidas
+
+Para los excluidos se ha considerado no ser implementados por varios motivos:
+
+-La cantidad de tiempo que conllevaría su implementación 
+
+-No son historias de usuarios prioritarias para el cliente 
+
 1. Como desarrollador querría acceder a todas las estadísticas de los usuarios y página web para saber cómo mejorarla en un futuro. 
 
 2. Como empresa quiero que si existe un contrato con algún creador de contenido, su contenido se recomiende más en la página de inicio. 
