@@ -18,9 +18,8 @@ Priorización y estimación horas-esfuerzo
 Bolsa extra de HU
 	
 HU excluidas
-	
-	
 
+Viabilidad
 
 
 # Definición de la empresa de desarrollo software.
@@ -57,50 +56,52 @@ Las razones por las que se ha optado por este modelo serán las siguientes:
 
 Como se ha mencionado anteriormente se elegirá la opción de Scrum como modelo adaptado a las necesidades del equipo. 
 
-**-Duración del sprint:** los sprints tendrán una duración de una semana, lo que permitirá ciclos de desarrollo rápidos y frecuentes, adecuados para el calendario universitario. 
+**● Duración del sprint:** los sprints tendrán una duración de una semana, lo que permitirá ciclos de desarrollo rápidos y frecuentes, adecuados para el calendario universitario. 
 
-**-Planificación del sprint:** al inicio de cada sprint el equipo se reunirá para definir y repartir las tareas y definir los objetivos del sprint.
+**● Planificación del sprint:** al inicio de cada sprint el equipo se reunirá para definir y repartir las tareas y definir los objetivos del sprint.
 
-**-Reuniones diarias:** Dado que las reuniones no pueden ser diarias debido a la carga de trabajo de otras asignaturas, serán cada dos o tres días. En estas se definirán los objetivos y tareas de la sesión diaria.
+**● Reuniones diarias:** Dado que las reuniones no pueden ser diarias debido a la carga de trabajo de otras asignaturas, serán cada dos o tres días. En estas se definirán los objetivos y tareas de la sesión diaria.
 
--**Revisión del sprint:**  al finalizar cada sprint el equipo tendrá una reunión para revisar el trabajo realizado. 
+● **Revisión del sprint:**  al finalizar cada sprint el equipo tendrá una reunión para revisar el trabajo realizado. 
 
-**-Retrospectiva del sprint:** después de la revisión del sprint el equipo se reunirá para discutir lo que funcionó bien y lo que se puede mejorar. 
+**● Retrospectiva del sprint:** después de la revisión del sprint el equipo se reunirá para discutir lo que funcionó bien y lo que se puede mejorar. 
 
 Teniendo en cuenta esto, el equipo trabajará con una semana de Sprint con sesiones cada 2-3 días (3 sesiones por Sprint) debido a las incompatibilidades de horario.
 
 # Definición de la idea o producto a desarrollar. 
 
 La idea es desarrollar una plataforma de streaming de video similar a NETFLIX, en la que se garantice una experiencia de video de alta calidad permitiendo a los usuarios gestionar contenido.
+
 Este producto permitiría a los creadores de contenido subir sus videos y monetizarlos. Los modelos de monetización se basarán en una suscripción Premium para los usuarios creadores con el objetivo de que los consumidores realicen un pago mensual o anual para acceder a contenido exclusivo. 
+
 A su vez se deberá tener en cuenta un motor de recomendaciones basado en un algoritmo que procesa el historial de visualizaciones y preferencias. 
 
 En cuanto a la subida y gestión de contenido se diferenciarán ciertas características principales:
 
-**-Gestión del perfil:** Cada usuario tendría su propio perfil donde pueden organizar los vídeos en listas de reproducción.
+**● Gestión del perfil:** Cada usuario tendría su propio perfil donde pueden organizar los vídeos en listas de reproducción.
 
-**-Herramientas de Edición:** Para distintos apartados de la aplicación.
+**● Herramientas de Edición:** Para distintos apartados de la aplicación.
 
-**-Análisis y estadísticas:** Los usuarios podrían acceder a estadísticas de visualizaciones, retención de audiencia e interacción.
+**● Análisis y estadísticas:** Los usuarios podrían acceder a estadísticas de visualizaciones, retención de audiencia e interacción.
 
-**-Sistema de puntuación y opiniones:** Cada usuario podrá calificar cada video o  contenido con una puntuación. Además, se dejarán comentarios junto con su puntuación de forma estructurada y detallada. 
+**● Sistema de puntuación y opiniones:** Cada usuario podrá calificar cada video o  contenido con una puntuación. Además, se dejarán comentarios junto con su puntuación de forma estructurada y detallada. 
 
 La personalización y las recomendaciones avanzadas se basarán en:
 
-**-Algoritmo de recomendación personalizado:** Basado en los gustos y hábitos de visualización del usuario (la plataforma sugeriría videos).
+**● Algoritmo de recomendación personalizado:** Basado en los gustos y hábitos de visualización del usuario (la plataforma sugeriría videos).
 
-**-Listas de Reproducción Automatizada:** Se podrían crear listas de reproducción automáticas según el tipo de contenido que consume el usuario, agrupadas por tema, género etc.
+**● Listas de Reproducción Automatizada:** Se podrían crear listas de reproducción automáticas según el tipo de contenido que consume el usuario, agrupadas por tema, género etc.
 
 # Definición de los requisitos. 
 Los requisitos se definen como historias de usuario para garantizar que el desarrollo del producto esté centrado en las necesidades y expectativas del usuario final. Las razones por las que se ha elegido optar por la definición de los requisitos de esta forma son:
 
--Estas historias de usuario están especificadas  desde la perspectiva del usuario lo que permite al equipo de desarrollo hacer el enfoque con un valor real. 
+Estas historias de usuario están especificadas  desde la perspectiva del usuario lo que permite al equipo de desarrollo hacer el enfoque con un valor real. 
 
--Las historias de usuario permiten que los requisitos evolucionen a lo largo del proyecto, adaptándose a los cambios de prioridades o necesidades del cliente.
+Las historias de usuario permiten que los requisitos evolucionen a lo largo del proyecto, adaptándose a los cambios de prioridades o necesidades del cliente.
 
--En scrum, el Producto Backlog está compuesto por un conjunto de historias de usuario que el Producto Owner puede priorizar. Esto facilita que el enfoque vaya dirigido en las funcionalidades que son más importantes para el negocio.
+En scrum, el Producto Backlog está compuesto por un conjunto de historias de usuario que el Producto Owner puede priorizar. Esto facilita que el enfoque vaya dirigido en las funcionalidades que son más importantes para el negocio.
 
--En resumen, las historias de usuario en Scrum permiten priorizar y planificar el trabajo de manera ágil, asegurando que cada entrega incremente el valor del producto mientras se adaptan a las necesidades cambiantes del usuario final
+En resumen, las historias de usuario en Scrum permiten priorizar y planificar el trabajo de manera ágil, asegurando que cada entrega incremente el valor del producto mientras se adaptan a las necesidades cambiantes del usuario final
 
 
 ### Requisitos épicos
@@ -178,11 +179,11 @@ El total de horas de esfuerzo que se requieren para implementar las historias de
 
 Es importante considerar la disponibilidad de cada miembro del equipo. No siempre estarán disponibles el 100% del tiempo debido a factores como:
 
--Días de clase.
+● Días de clase.
 
--Tiempo dedicado a reuniones de Scrum (Daily Scrum, Retrospectiva, Planificación, Refinamientos).
+● Tiempo dedicado a reuniones de Scrum (Daily Scrum, Retrospectiva, Planificación, Refinamientos).
 
--Tiempo de ocio y tiempo de uso personal.
+● Tiempo de ocio y tiempo de uso personal.
 
 Para cada miembro del equipo, se calcula cuántas horas diarias puede dedicar al trabajo efectivo durante el sprint teniendo en cuenta que por cada sprint se va a trabajar 3 días.
 
@@ -233,3 +234,41 @@ Para los excluidos se ha considerado no ser implementados por varios motivos:
 2. Como empresa quiero que si existe un contrato con algún creador de contenido, su contenido se recomiende más en la página de inicio. 
 
 3. Como desarrollador me gustaría tener enlace con acceso a una base de datos externa.
+
+**Viabilidad**
+
+En cuanto a la viabilidad temporal del proyecto cabe destacar que las
+tareas destinadas a cada Sprint, coinciden con las tareas de cada
+requisitos épicos. Por tanto, en este proyecto, se desarrollará un
+requisito épico por sprint ya que así lo ha permitido la capacidad del
+equipo y el tiempo disponible en cada Sprint.
+
+En cuanto a viabilidad económica, se presenta la siguiente tabla:
+
+![image](https://github.com/user-attachments/assets/8eaf9ccf-dd06-4f87-bdba-cd84e8841f85)
+
+El perfil de Product Owner y Scrum Master tendrán un coste estimado
+de 60 € a la hora. Teniendo en cuenta que estos roles harán la gestión
+del Backlog y ayudarán en la realización de las HU:
+
+ ● Product Owner(22,5 h = 23h) - Supondría un gasto de 1.350€ en el
+   proyecto.
+ ● Scrum Master (19,1 h = 20h) - Supondría un gasto de 1.200€ en el
+   proyecto.
+
+Los developers se encargarán del desarrollo de todas las historias de
+usuario, cobrando 45 € a la hora. Teniendo en cuenta que existen 21
+Historias de usuario (9 de 5h,1 de 4h y 11 de 3h):
+
+ ● Developer 1 (18,4 = 19) - Supondría un gasto de 855€ en el proyecto.
+
+ ● Developer 2 (18,4 = 19) - Supondría un gasto de 855€ en el
+proyecto.
+
+ ● Developer 3 (18,4 = 19) - Supondría un gasto de 855€ en el
+proyecto.
+
+Por tanto, el proyecto supondrá un gasto de personal de 5.115€ en total.
+
+** Nota:** Datos de horas y sueldos obtenidos tras la realización de la
+planificación en ProjectLibre.
