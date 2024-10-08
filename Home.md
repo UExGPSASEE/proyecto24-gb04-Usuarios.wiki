@@ -229,6 +229,8 @@ Para los excluidos se ha considerado no ser implementados por varios motivos:
 
 -No son historias de usuarios prioritarias para el cliente 
 
+Las historias de usuario excluidas son:
+
 1. Como desarrollador querría acceder a todas las estadísticas de los usuarios y página web para saber cómo mejorarla en un futuro. 
 
 2. Como empresa quiero que si existe un contrato con algún creador de contenido, su contenido se recomiende más en la página de inicio. 
