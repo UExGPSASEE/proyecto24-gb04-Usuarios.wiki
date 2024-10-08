@@ -186,7 +186,7 @@ Es importante considerar la disponibilidad de cada miembro del equipo. No siempr
 
 Para cada miembro del equipo, se calcula cuántas horas diarias puede dedicar al trabajo efectivo durante el sprint teniendo en cuenta que por cada sprint se va a trabajar 3 días.
 
-![image](https://github.com/user-attachments/assets/ef1e8dfd-41af-4ed0-979e-4f06390f3e93)
+![image](https://github.com/user-attachments/assets/89ee6350-e96c-4d4d-aa48-de9e2718f8fe)
 
 Las horas totales por día es de 13,5 horas sprint por lo que las horas de cada sprint dedicadas al proyecto sera 40,5 horas
 
