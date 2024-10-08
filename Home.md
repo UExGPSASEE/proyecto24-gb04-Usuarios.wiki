@@ -221,7 +221,7 @@ Una bolsa extra de historias de usuario es un conjunto adicional de historias de
 
 13. Como usuario me gustaría poder ver las recomendaciones de otros usuarios.
 
-HU excluidas
+# HU excluidas
 
 Para los excluidos se ha considerado no ser implementados por varios motivos:
 
@@ -235,13 +235,9 @@ Para los excluidos se ha considerado no ser implementados por varios motivos:
 
 3. Como desarrollador me gustaría tener enlace con acceso a una base de datos externa.
 
-**Viabilidad**
+# Viabilidad
 
-En cuanto a la viabilidad temporal del proyecto cabe destacar que las
-tareas destinadas a cada Sprint, coinciden con las tareas de cada
-requisitos épicos. Por tanto, en este proyecto, se desarrollará un
-requisito épico por sprint ya que así lo ha permitido la capacidad del
-equipo y el tiempo disponible en cada Sprint.
+En cuanto a la viabilidad temporal del proyecto cabe destacar que las tareas destinadas a cada Sprint, coinciden con las tareas de cada requisitos épicos. Por tanto, en este proyecto, se desarrollará un requisito épico por sprint ya que así lo ha permitido la capacidad del equipo y el tiempo disponible en cada Sprint.
 
 En cuanto a viabilidad económica, se presenta la siguiente tabla:
 
