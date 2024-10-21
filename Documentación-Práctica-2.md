@@ -23,3 +23,58 @@ Epica 3
 Epica 4
 
 ![image](https://github.com/user-attachments/assets/21285553-8183-469c-a7c3-e878f0fb9a59)
+
+Cada Sprint se representa mediante un tablero. Cada tablero tendrá definido una series de incidencias que corresponden con una tarea a realizar.
+
+### **Tableros Sprint**
+
+**Sprint 1**
+
+Presenta 7 incidencias y su duración está comprendida entre el 28 de octubre y el 4 de noviembre.
+
+![image](https://github.com/user-attachments/assets/4eef6733-c756-49e7-a961-85d2a1035d10)
+
+
+**Sprint 2**
+
+Contiene 11 incidencias y su duración es desde el 4 de noviembre al 11 de noviembre
+
+![image](https://github.com/user-attachments/assets/15374ef5-ca25-4e8e-986b-f80f6af847a8)
+
+
+**Sprint 3**
+
+Está compuesto por 12 incidencias y se encuentra comprendida entre el 11 de noviembre y el 18 de noviembre
+
+![image](https://github.com/user-attachments/assets/5916cfeb-b4d9-4341-b203-c18a769ff7f6)
+
+
+**Sprint 4**
+
+Se compone de 7 incidencias, empieza el 18 de noviembe y termina el 25 de noviembre.
+
+![image](https://github.com/user-attachments/assets/a4a7a2b6-08cd-4c37-92d0-0e68f4e73b84)
+
+### **Codificación**
+
+El nombre de las épicas presenta la siguiente estructura:
+
+EP [número de la épica]. [nombre de la épica]
+
+Las historias de usuario se definirán de esta forma:
+
+HU [número de la historia de usuario]. [nombre de la historia de usuario]
+
+### **Etiquetas**
+
+Las etiquetas de cada historia de usuario siguen el siguiente formato:
+
+[EPICA][SPRINT]
+
+Ejemplo: [EP1][SPR1] (La tarea estará dentro del sprint 1 de la epica 1)
+
+
+
+
+
+
