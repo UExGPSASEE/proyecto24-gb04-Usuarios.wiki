@@ -59,19 +59,19 @@ Se compone de 7 incidencias, empieza el 18 de noviembe y termina el 25 de noviem
 
 El nombre de las épicas presenta la siguiente estructura:
 
-EP [número de la épica]. [nombre de la épica]
+EP **[número de la épica]**. **[nombre de la épica]**
 
 Las historias de usuario se definirán de esta forma:
 
-HU [número de la historia de usuario]. [nombre de la historia de usuario]
+HU **[número de la historia de usuario]**. **[nombre de la historia de usuario]**
 
 ### **Etiquetas**
 
 Las etiquetas de cada historia de usuario siguen el siguiente formato:
 
-[EPICA][SPRINT]
+**[EPICA][SPRINT]**
 
-Ejemplo: [EP1][SPR1] (La tarea estará dentro del sprint 1 de la epica 1)
+Ejemplo: **[EP1][SPR1]** (La tarea estará dentro del sprint 1 de la epica 1)
 
 
 
