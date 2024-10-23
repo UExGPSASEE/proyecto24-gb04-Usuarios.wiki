@@ -110,7 +110,7 @@ Cabe destacar que los miembros que presentan los roles de Product Owner y Scrum 
 
 ![image](https://github.com/user-attachments/assets/6e67e3f1-2e65-41c2-9f83-fb4ee06491f8)
 
-El esfuerzo de los desarrolladores estará enfocado en las tareas centradas en la implementación.
+El esfuerzo de los desarrolladores estará enfocado en las tareas de implementación.
  
 
 
