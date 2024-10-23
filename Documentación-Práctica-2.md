@@ -82,21 +82,27 @@ En el Jira, la opción de precedencia se realiza en el apartado de incidencias v
 
 ![image](https://github.com/user-attachments/assets/573f214a-2b36-4ad3-b203-0505e6440832)
 
+Algunas de las precedencias mas importantes son:
+
+**Precedencia 1:** Las tareas de editar perfil y seguir perfiles preceden de la tarea "registro de usuario".
 
 
-
-Precedencia 1: Las tareas de editar perfil y seguir perfiles preceden de la tarea "registro de usuario".
-
-
-Precedencia 2: Las tareas relacionadas con la previsualización del contenido, la subida de videos y la interacción de me gustas y comentarios van precedidas de la tarea "visualizar contenido".
+**Precedencia 2:** Las tareas relacionadas con la previsualización del contenido, la subida de videos y la interacción de me gustas y comentarios van precedidas de la tarea "visualizar contenido".
 
 
-Precedencia 3: Una vez subidos los videos, la tarea que precede será la de editar los datos del video subido.
+**Precedencia 3:** Una vez subidos los videos, la tarea que precede será la de editar los datos del video subido.
 
+**Precedencia 4: **Las tareas relacionadas con la recomendación de videos, top vídeos, motor de búsqueda y ordenación por género preceden de la tarea de recomendaciones de la página de inicio.
 
+Precedencia 5: Las tareas que tienen que ver con la gestión de comentarios y vídeos se realizarán una vez completadas las tareas de registrar un usuario o subir un vídeo
 
 ### **Asignación de tareas y conclusiones**
 
+La asignación de tareas se ha realizado teniendo en cuenta cada una de las horas de esfuerzo que presenta cada miembro del proyecto, asignando de esta forma, las tareas cuya duración correspondan con las horas de esfuerzo disponible de cada uno.
+
+![image](https://github.com/user-attachments/assets/204b7579-48bd-4b0c-acbf-0dbcd1f34dcb)
+
+Cada tarea tendrá como responsable un miembro del grupo y será este el que organice el reparto de las subtareas a los demás integrantes
 
 
 
