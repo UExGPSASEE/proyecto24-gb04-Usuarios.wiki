@@ -74,6 +74,30 @@ Las etiquetas de cada historia de usuario siguen el siguiente formato:
 Ejemplo: **[EP1][SPR1]** (La tarea estará dentro del sprint 1 de la epica 1)
 
 
+### **Precedencias**
+
+La precedencia de tareas se refiere a la relación de dependecia que existe en diferentes tareas, es decir, existen diferentes tipos de tareas que deben completarse antes de que otras puedan comenzar. En este proyecto se dan una serie de precedencias en cada uno de los sprints. 
+
+En el Jira, la opción de precedencia se realiza en el apartado de incidencias vinculadas:
+
+![image](https://github.com/user-attachments/assets/573f214a-2b36-4ad3-b203-0505e6440832)
+
+
+
+
+Precedencia 1: Las tareas de editar perfil y seguir perfiles preceden de la tarea "registro de usuario".
+
+
+Precedencia 2: Las tareas relacionadas con la previsualización del contenido, la subida de videos y la interacción de me gustas y comentarios van precedidas de la tarea "visualizar contenido".
+
+
+Precedencia 3: Una vez subidos los videos, la tarea que precede será la de editar los datos del video subido.
+
+
+
+### **Asignación de tareas y conclusiones**
+
+
 
 
 
