@@ -92,9 +92,9 @@ Algunas de las precedencias mas importantes son:
 
 **Precedencia 3:** Una vez subidos los videos, la tarea que precede será la de editar los datos del video subido.
 
-**Precedencia 4: **Las tareas relacionadas con la recomendación de videos, top vídeos, motor de búsqueda y ordenación por género preceden de la tarea de recomendaciones de la página de inicio.
+**Precedencia 4:** Las tareas relacionadas con la recomendación de videos, top vídeos, motor de búsqueda y ordenación por género preceden de la tarea de recomendaciones de la página de inicio.
 
-Precedencia 5: Las tareas que tienen que ver con la gestión de comentarios y vídeos se realizarán una vez completadas las tareas de registrar un usuario o subir un vídeo
+**Precedencia 5:** Las tareas que tienen que ver con la gestión de comentarios y vídeos se realizarán una vez completadas las tareas de registrar un usuario o subir un vídeo
 
 ### **Asignación de tareas y conclusiones**
 
@@ -102,7 +102,7 @@ La asignación de tareas se ha realizado teniendo en cuenta cada una de las hora
 
 ![image](https://github.com/user-attachments/assets/204b7579-48bd-4b0c-acbf-0dbcd1f34dcb)
 
-Cada tarea tendrá como responsable un miembro del grupo y será este el que organice el reparto de las subtareas a los demás integrantes
+Cada tarea tendrá como responsable un miembro del grupo y será este el que organice el reparto de las subtareas a los demás integrantes.
 
 
 
