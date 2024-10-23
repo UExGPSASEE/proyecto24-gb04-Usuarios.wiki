@@ -98,7 +98,9 @@ Algunas de las precedencias mas importantes son:
 
 ### **Asignación de tareas y conclusiones**
 
-La asignación de tareas se ha realizado teniendo en cuenta cada una de las horas de esfuerzo que presenta cada miembro del proyecto, asignando de esta forma, las tareas cuya duración correspondan con las horas de esfuerzo disponible de cada uno.
+La asignación de tareas se ha realizado teniendo en cuenta cada una de las horas de esfuerzo que presenta cada miembro del proyecto, asignando de esta forma, las tareas cuya duración correspondan con las horas de esfuerzo disponible de cada uno. 
+
+En esta tabla se muestra cada una de las horas de esfuerzo que invierte cada miembro del grupo por cada tarea a realizar separado por sprints.
 
 ![image](https://github.com/user-attachments/assets/204b7579-48bd-4b0c-acbf-0dbcd1f34dcb)
 
