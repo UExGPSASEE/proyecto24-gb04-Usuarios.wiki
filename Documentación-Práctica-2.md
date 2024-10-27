@@ -112,8 +112,9 @@ Cabe destacar que los miembros que presentan los roles de Product Owner y Scrum 
 
 El esfuerzo de los desarrolladores estará enfocado en las tareas de implementación.
  
+# ANEXO I : Actas de reunión de la práctica.
 
-
+![image](https://github.com/user-attachments/assets/976517e0-faea-49cf-928a-83459d9fe6c0)
 
 
 
