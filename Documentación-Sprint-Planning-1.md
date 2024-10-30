@@ -107,7 +107,7 @@ La suma de todas las estimaciones de esfuerzo dan un total de 18 horas y la suma
 
 Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben seguir los siguientes criterios de aceptación:
 
-**1. HU1. Registro de usuario**
+**HU1. Registro de usuario**
 
 -Pruebas unitarias y de integración realizadas y aprobadas.
 
@@ -119,22 +119,22 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 -Demostración de la funcionalidad en el entorno de pruebas.
 
-**2. HU21. Editar perfil** 
+**HU21. Editar perfil** 
 
 Pruebas unitarias para cada campo editable del perfil.
 
-Pruebas de regresión para asegurar que otros componentes no se vean afectados.
+-Pruebas de regresión para asegurar que otros componentes no se vean afectados.
 
-Revisión de código completada y retroalimentación implementada.
+-Revisión de código completada y retroalimentación implementada.
 
-Documentación técnica sobre los cambios realizados en la edición del perfil.
+-Documentación técnica sobre los cambios realizados en la edición del perfil.
 
-**3. HU6. Seguir perfiles** 
+**HU6. Seguir perfiles** 
 
-Validación de la funcionalidad de "seguir" y "dejar de seguir" perfiles, con pruebas unitarias.
+-Validación de la funcionalidad de "seguir" y "dejar de seguir" perfiles, con pruebas unitarias.
 
-Código revisado y comentarios pertinentes añadidos.
+-Código revisado y comentarios pertinentes añadidos.
 
-Documentación sobre el comportamiento esperado.
+-Documentación sobre el comportamiento esperado.
 
-Pruebas de aceptación de usuario completadas y aprobadas.
+-Pruebas de aceptación de usuario completadas y aprobadas.
