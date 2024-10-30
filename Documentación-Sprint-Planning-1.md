@@ -83,7 +83,7 @@
 
 Esta tabla especifica el tiempo necesario para realizar cada historia de usuario así como las tareas de la gestión del sprint y refinamiento del backlog
  
-![image](https://github.com/user-attachments/assets/b6426511-342e-4082-999b-902a0ddac979)
+![image](https://github.com/user-attachments/assets/2b2bccd3-1a87-425d-b2b6-51164525ce24)
 
 * **Capacidad del equipo:** Las horas totales por día es de 14 horas por lo que las horas de cada sprint dedicadas al proyecto serán 42 horas.
 
@@ -99,7 +99,7 @@ Las tareas a realizar cada día son:
 
 **Sábado:** Se continuará con la implementación de editar perfil, se creará la Api para actualizar datos, se gestionará la subida de la imagen de perfil, y se llevará a cabo la conexión entre el Front-end y el Back-end. Una vez acabado se empezará con la siguiente historia de usuario que se corresponde con la de seguir perfiles, donde se crearán los html y css correspondientes y se harán las tareas de endpoint para seguir un perfil. A su vez, se creará la base de datos y las tablas asociadas y por último se actualizará el estado de “seguido” a no “seguido”.
 
-![image](https://github.com/user-attachments/assets/e4a9e57a-9b6b-467f-97b2-bf3a1326f01b)
+![image](https://github.com/user-attachments/assets/222dbe90-3c73-414d-910a-f6573c5274a0)
 
 La suma de todas las estimaciones de esfuerzo dan un total de 18 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
 
