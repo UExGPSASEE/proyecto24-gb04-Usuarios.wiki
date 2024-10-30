@@ -89,6 +89,16 @@ Esta tabla especifica el tiempo necesario para realizar cada historia de usuario
 
 * **Estimación de tareas:** Las horas totales de esfuerzo en el primer sprint son 18 horas. No excede la capacidad del equipo.
 
+Estas 18 horas de esfuerzo se dividirán en 3 días a lo largo de la semana, correspondientes al sprint 1. Los días de trabajo serán asignados el lunes, miércoles y sábado.
+
+Las tareas a realizar cada día son: 
+
+**Lunes:** Se comenzará con la realización del sprint planning,al igual que la documentación, y se tendrá en cuenta la estimación del trabajo del sprint.
+
+**Miércoles:** Se  realizará todo lo relacionado con la creación del html, css y Back-End, además de las tareas relacionadas con la conexión y creación de la base de datos del Registro de usuario.También se comenzará con la siguiente historia de usuario que sería la de editar perfil, con su correspondiente html y css y se implementarán sus validaciones en el front-end.
+
+**Sábado:** Se continuará con la implementación de editar perfil, se creará la Api para actualizar datos, se gestionará la subida de la imagen de perfil, y se llevará a cabo la conexión entre el Front-end y el Back-end. Una vez acabado se empezará con la siguiente historia de usuario que se corresponde con la de seguir perfiles, donde se crearán los html y css correspondientes y se harán las tareas de endpoint para seguir un perfil. A su vez, se creará la base de datos y las tablas asociadas y por último se actualizará el estado de “seguido” a no “seguido”.
+
 ![image](https://github.com/user-attachments/assets/e4a9e57a-9b6b-467f-97b2-bf3a1326f01b)
 
 La suma de todas las estimaciones de esfuerzo dan un total de 18 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
