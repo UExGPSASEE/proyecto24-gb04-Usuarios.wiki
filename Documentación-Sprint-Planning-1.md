@@ -109,8 +109,6 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 **HU1. Registro de usuario**
 
--Pruebas unitarias y de integración realizadas y aprobadas.
-
 -Validación de datos de usuario y manejo de errores implementados.
 
 -Código revisado y aprobado en la revisión de pares.
@@ -120,8 +118,6 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 -Demostración de la funcionalidad en el entorno de pruebas.
 
 **HU21. Editar perfil** 
-
-Pruebas unitarias para cada campo editable del perfil.
 
 -Pruebas de regresión para asegurar que otros componentes no se vean afectados.
 
