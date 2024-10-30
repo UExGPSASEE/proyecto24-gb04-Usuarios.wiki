@@ -37,7 +37,7 @@
 
 3. El usuario debe poder confirmar los cambios antes de hacerlo.
  
-Puntos de historia o estimación: 4 horas. 
+**Puntos de historia o estimación:** 4 horas. 
 
 **Desglose por tareas:**
 
@@ -63,7 +63,7 @@ Puntos de historia o estimación: 4 horas.
  
 2. Al pulsar “seguir” o “dejar de seguir”, el estado debe actualizarse en tiempo real, mostrando “siguiendo” o “seguir”.
   
-Puntos de historia o estimación: 5 horas. 
+**Puntos de historia o estimación:** 5 horas. 
 
 **Desglose por tareas:**
 
