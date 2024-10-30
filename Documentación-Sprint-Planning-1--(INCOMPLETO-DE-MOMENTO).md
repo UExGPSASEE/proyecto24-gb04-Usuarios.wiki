@@ -17,18 +17,25 @@
 
 **SUB2-HU6.** Diseñar el código CSS asociado: 45 minutos. Asignación: Javier Chacón Milán. 
 
+**SUB3-HU6.** Realizar las tareas de endpoint para seguir un perfil: 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
 
-SUB3-HU6. Realizar las tareas de endpoint para seguir un perfil: 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
-SUB4-HU6. Crear la base de datos asociada: 45 minutos. Asignación: Juan Manuel Mayo Beltrán. 
-SUB5-HU6. Crear las tablas de la base de datos asociadas: 30 minutos. Asignación: Carlos García Sánchez. 
-SUB6-HU6. Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido": 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
-### **H21. Editar Perfil.** 
-Descripción: Como usuario me gustaría editar mi perfil.
-Criterios de aceptación: 
-El usuario debe poder modificar los campos de su perfil (nombre, correo…). 
-Deben poder validarse los datos modificados antes de guardarlos. 
-El usuario debe poder confirmar los cambios antes de hacerlo. 
-Puntos de historia o estimación: 4 horas. 
+**SUB4-HU6.** Crear la base de datos asociada: 45 minutos. Asignación: Juan Manuel Mayo Beltrán. 
+
+**SUB5-HU6.** Crear las tablas de la base de datos asociadas: 30 minutos. Asignación: Carlos García Sánchez. 
+
+**SUB6-HU6.** Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido": 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
+
+* ### **H21. Editar Perfil.** 
+
+**Descripción:** Como usuario me gustaría editar mi perfil.
+
+**Criterios de aceptación: **
+
+1. El usuario debe poder modificar los campos de su perfil (nombre, correo…). 
+2. Deben poder validarse los datos modificados antes de guardarlos. 
+3. El usuario debe poder confirmar los cambios antes de hacerlo. 
+4. Puntos de historia o estimación: 4 horas. 
+
 Desglose por tareas: 
 SB1-HU21. Diseño del html correspondiente: 30 minutos. Asignación: Carlos García Sánchez. 
 SUB2-HU21. Diseñar el código CSS asociado: 30 minutos. Asignación: Carlos García Sánchez. 
