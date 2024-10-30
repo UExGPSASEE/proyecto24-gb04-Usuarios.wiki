@@ -103,7 +103,7 @@ Las tareas a realizar cada día son:
 
 La suma de todas las estimaciones de esfuerzo dan un total de 18 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
 
-## **Definición del criterio de Hecho**
+## **Definición del Criterio de Hecho**
 
 Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben seguir los siguientes criterios de aceptación:
 
