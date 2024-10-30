@@ -1,4 +1,4 @@
-# DOCUMENTACIÓN SPRINT PLANNING 1
+## **Especificaciones historias de usuario**
 
 * ### HU1. Registro de usuario. 
 
