@@ -1,3 +1,6 @@
+## **Objetivo del sprint**
+Implementar las funcionalidades básicas para el registro del usuario, la edición del perfil del mismo y la opción de "seguir" o "dejar de seguir" a otros usuarios, garantizando una integración efectiva entre la interfaz y el sistema de backend. 
+
 ## **Especificaciones historias de usuario**
 
 * ### HU1. Registro de usuario. 
