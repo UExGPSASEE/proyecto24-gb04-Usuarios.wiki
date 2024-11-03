@@ -140,8 +140,8 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 ## Sprint planning
 
-![image](https://github.com/user-attachments/assets/4a782a49-8bd8-4a7c-b4d5-81553966e6bb)
-![image](https://github.com/user-attachments/assets/c01a87f4-4328-4412-8375-7e29b513d55e)
+![image](https://github.com/user-attachments/assets/b9712764-f33e-41db-b34f-f1a0337490a6)
+![image](https://github.com/user-attachments/assets/5c1fb5f1-17da-47f8-b75c-8a4158b72e87)
 
 ## Sprint review
 
