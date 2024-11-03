@@ -122,7 +122,6 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 **HU21. Editar perfil** 
 
--Pruebas de regresión para asegurar que otros componentes no se vean afectados.
 
 -Revisión de código completada y retroalimentación implementada.
 
