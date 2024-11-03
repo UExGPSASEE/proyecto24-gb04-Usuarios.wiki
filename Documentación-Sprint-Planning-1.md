@@ -136,3 +136,10 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 -Documentación sobre el comportamiento esperado.
 
 -Pruebas de aceptación de usuario completadas y aprobadas.
+
+
+## Sprint planning
+
+![image](https://github.com/user-attachments/assets/4a782a49-8bd8-4a7c-b4d5-81553966e6bb)
+![image](https://github.com/user-attachments/assets/c01a87f4-4328-4412-8375-7e29b513d55e)
+
