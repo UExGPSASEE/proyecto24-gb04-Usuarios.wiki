@@ -142,4 +142,10 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 ![image](https://github.com/user-attachments/assets/4a782a49-8bd8-4a7c-b4d5-81553966e6bb)
 ![image](https://github.com/user-attachments/assets/c01a87f4-4328-4412-8375-7e29b513d55e)
+![image](https://github.com/user-attachments/assets/537f7ddb-5b62-4c91-bd92-f35d7dfd01e0)
+![image](https://github.com/user-attachments/assets/eb0be4a5-e4be-44b6-b1cc-c0c11860fdbd)
+![image](https://github.com/user-attachments/assets/d107a25d-684e-4e20-af6b-ad7676153be1)
+
+
+
 
