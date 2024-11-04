@@ -71,17 +71,17 @@ Sobre fondo claro: Usar #333 (negro).
 
  ### **4. Tarjetas y Contenedores**
 
-**Color de fondo:** Blanco #ffffff
+* **Color de fondo:** Blanco #ffffff
 
-**Bordes:** Redondeados, con border-radius: 8px o superior para una estética moderna.
+* **Bordes:** Redondeados, con border-radius: 8px o superior para una estética moderna.
 
-**Sombras:**
+* **Sombras:**
 
 -Utilizar una sombra suave para dar profundidad: box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3).
 
-**Padding:** 20px interno para separar el contenido del borde.
+* **Padding:** 20px interno para separar el contenido del borde.
 
-**Margen:** Separación adecuada entre las tarjetas, usando margin: 20px entre cada tarjeta.
+* **Margen:** Separación adecuada entre las tarjetas, usando margin: 20px entre cada tarjeta.
 
 **Ejemplo:**
 
@@ -89,7 +89,7 @@ Sobre fondo claro: Usar #333 (negro).
 
 ### **5. Fondos**
 
--Color de fondo de la página: #333
+* **Color de fondo de la página:** #333
 
 ![image](https://github.com/user-attachments/assets/ca5218b1-716e-46bb-af25-b81f9376a617)
 
