@@ -7,7 +7,7 @@ El ejemplo que sirve de guía es el aplicado en el perfil de cada usuario:
 ![image](https://github.com/user-attachments/assets/f2bfb095-7d40-4ee7-9080-0fa7a1171433)
 ![image](https://github.com/user-attachments/assets/0770cc21-eac0-4d69-b1a0-51199f2c1097)
 
-### ** 1. Colores de Referencia **
+### **1. Colores de Referencia**
 
 * Rojo Primario: #ff5e4d
 
@@ -72,10 +72,15 @@ Sobre fondo claro: Usar #333 (negro).
  ### **4. Tarjetas y Contenedores**
 
 **Color de fondo:** Blanco #ffffff
+
 **Bordes:** Redondeados, con border-radius: 8px o superior para una estética moderna.
+
 **Sombras:**
+
 -Utilizar una sombra suave para dar profundidad: box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3).
+
 **Padding:** 20px interno para separar el contenido del borde.
+
 **Margen:** Separación adecuada entre las tarjetas, usando margin: 20px entre cada tarjeta.
 
 **Ejemplo:**
@@ -84,7 +89,7 @@ Sobre fondo claro: Usar #333 (negro).
 
 ### **5. Fondos**
 
-Color de fondo de la página: #333
+-Color de fondo de la página: #333
 
 ![image](https://github.com/user-attachments/assets/ca5218b1-716e-46bb-af25-b81f9376a617)
 
@@ -100,13 +105,13 @@ Color de fondo de la página: #333
 
 * Campos de Entrada:
 
-Color de texto: #333
+-Color de texto: #333
 
-Borde: 1px solid #ddd
+-Borde: 1px solid #ddd
 
-Borde redondeado: 4px
+-Borde redondeado: 4px
 
-Padding interno: 10px
+-Padding interno: 10px
 
 * TextArea y Select:
 
