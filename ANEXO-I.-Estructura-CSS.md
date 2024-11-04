@@ -7,7 +7,7 @@ El ejemplo que sirve de guía es el aplicado en el perfil de cada usuario:
 ![image](https://github.com/user-attachments/assets/f2bfb095-7d40-4ee7-9080-0fa7a1171433)
 ![image](https://github.com/user-attachments/assets/0770cc21-eac0-4d69-b1a0-51199f2c1097)
 
-### 1. Colores de Referencia 
+### ** 1. Colores de Referencia **
 
 * Rojo Primario: #ff5e4d
 
@@ -25,7 +25,7 @@ El ejemplo que sirve de guía es el aplicado en el perfil de cada usuario:
 
 -Uso: Para tarjetas o contenedores de información que estarán sobre el fondo oscuro.
 
-### 2. Tipografía
+### **2. Tipografía**
 
 * Fuente principal: Arial, sans-serif
 
@@ -47,7 +47,7 @@ Sobre fondo oscuro: Usar #ffffff (blanco).
 
 Sobre fondo claro: Usar #333 (negro).
 
-### 3. Botones
+### **3. Botones**
 
 * Color de fondo: #ff5e4d
 
@@ -69,8 +69,7 @@ Sobre fondo claro: Usar #333 (negro).
 
 ![image](https://github.com/user-attachments/assets/529291b1-64ad-44f3-a8e8-d12931569117)
 
-
-### 4. Tarjetas y Contenedores
+ ### **4. Tarjetas y Contenedores**
 
 **Color de fondo:** Blanco #ffffff
 **Bordes:** Redondeados, con border-radius: 8px o superior para una estética moderna.
