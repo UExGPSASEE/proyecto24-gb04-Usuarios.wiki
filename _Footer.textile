@@ -1,4 +1,4 @@
-**Objetivos del sprint**
+## **Objetivos del sprint**
 
 Desarrollar las funcionalidades, el HTML y el CSS de interacción con contenido multimedia para permitir que los usuarios suban, visualicen y gestionen vídeos en su perfil, así como interactuar mediante comentarios y "me gusta". También, se debe realizar el refinamiento del backlog, así como realizar la retrospectiva del sprint anterior para mejorar el flujo de trabajo en equipo.
 
