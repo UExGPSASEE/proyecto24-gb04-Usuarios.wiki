@@ -1,5 +1,3 @@
-<!--StartFragment-->
-
 **Objetivos del sprint**
 
 Desarrollar las funcionalidades, el HTML y el CSS de interacción con contenido multimedia para permitir que los usuarios suban, visualicen y gestionen vídeos en su perfil, así como interactuar mediante comentarios y "me gusta". También, se debe realizar el refinamiento del backlog, así como realizar la retrospectiva del sprint anterior para mejorar el flujo de trabajo en equipo.
@@ -192,8 +190,4 @@ Desarrollar las funcionalidades, el HTML y el CSS de interacción con contenido 
 
     - **SB5-HU19. Creación de las Tablas de la BD:** 30 minutos. Asignación: Nicolás Benito Benito.
 
-**SB6-HU19. Establecer conexión con la base de datos.:** 15 minutos. Asignación: Nicolás Benito Benito.
-
-<!--EndFragment-->
-
-
+    - **SB6-HU19. Establecer conexión con la base de datos.:** 15 minutos. Asignación: Nicolás Benito Benito.
