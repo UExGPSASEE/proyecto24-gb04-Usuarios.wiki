@@ -240,3 +240,8 @@ Las tareas a realizar cada día son: 
 
 La suma de todas las estimaciones de esfuerzo dan un total de 32 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
 
+
+QUEDAN EL SPRINT PLANNING TABLA 
+DoD 
+Sprint review 
+Sprint retrospective
