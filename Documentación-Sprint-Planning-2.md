@@ -191,3 +191,57 @@ Desarrollar las funcionalidades, el HTML y el CSS de interacción con contenido 
     - **SB5-HU19. Creación de las Tablas de la BD:** 30 minutos. Asignación: Nicolás Benito Benito.
 
     - **SB6-HU19. Establecer conexión con la base de datos.:** 15 minutos. Asignación: Nicolás Benito Benito.
+
+
+<!--StartFragment-->
+
+Esta tabla especifica el tiempo necesario para realizar cada historia de usuario así como para las tareas de la gestión del sprint y refinamiento del backlog:
+
+<!--StartFragment-->
+
+|                               |         |         |         |         |         |         |                |
+| ----------------------------- | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :------------: |
+| **HU**                        | **SB1** | **SB2** | **SB3** | **SB4** | **SB5** | **SB6** | **HORA/TAREA** |
+| HU2. Visualizar contenido.    |   30m   |   30m   |    2h   |    1h   |    1h   |         |       5h       |
+| HU3. Subir vídeos.            |   30m   |   30m   |  1h 30m |   30m   |    1h   |         |       4h       |
+| HU4. Escribir comentarios     |   45m   |   45m   |  1h 30m |   30m   |   30m   |    1h   |       5h       |
+| HU5. Previsualizar contenido. |   30m   |   30m   |  1h 30m |   30m   |         |         |       3h       |
+| HU16. Ver los comentarios.    |   30m   |   30m   |   30m   |  1h 30m |         |         |       3h       |
+| HU18. Editar datos vídeo.     |   30m   |   30m   |    2h   |   1h    |    1h   |         |       5h       |
+| HU19. Dar me gusta.           |   30m   |   30m   |    1h   |   15m   |   30m   |   15m   |       3h       |
+| **MGT**                       | **SB1** | **SB2** | **SB3** | **SB4** | **SB5** | **SB6** | **HORA/TAREA** |
+| MGT1-Refinamiento del Backlog |   30m   |   30m   |    -    |    -    |    -    |    -    |       1h       |
+| MGT2-Planificación del sprint |   10m   |   25m   |   25m   |    -    |    -    |    -    |       1h       |
+| MGT3-Revisión del sprint      |   30m   |   30m   |    -    |    -    |    -    |    -    |       1h       |
+| MGT4-Retrospectiva del sprint |   15m   |   15m   |   15m   |   15m   |    -    |    -    |       1h       |
+| **TOTAL HORAS**               |   32h   |         |         |         |         |         |                |
+
+- **Capacidad del equipo:** Las horas totales por día es de 14 horas por lo que las horas de cada sprint dedicadas al proyecto serán 42 horas.
+
+- **Estimación de tareas:** Las horas totales de esfuerzo en el primer sprint son 32 horas. No excede la capacidad del equipo.
+
+Estas 32 horas de esfuerzo se dividirán en 3 días a lo largo de la semana, correspondiente al sprint 2. Estos días de trabajo serán asignados el lunes, miércoles y sábado.
+
+Las tareas a realizar cada día son: 
+
+**Lunes:** Se comenzará con la realización del sprint planning,al igual que la documentación, y se tendrá en cuenta la estimación del trabajo del sprint.
+
+**Miércoles:** Se realizará la creación del html, css, backend y se gestionarán las bases de datos de las historias de usuario relacionadas con la visualización del contenido, dar ‘me gusta’ y escribir comentarios.
+
+**Sábado:** Se implementará el html, css y backend de las historias de usuario que tienen que ver con la subida y edición de cada uno de los vídeos del perfil de cada usuario. Además se hará posible la vista de la previsualización de cada contenido y de la visualización de los comentarios de cada usuario.
+
+|                |                                                                                                           |                       |                         |                        |
+| :------------: | :-------------------------------------------------------------------------------------------------------: | :-------------------: | :---------------------: | :--------------------: |
+| **Integrante** |                                          **Subtareas a realizar**                                         | **Esfuerzo empleado** | **Esfuerzo disponible** | **¿Excede capacidad?** |
+|      MILA      |     HU2-SUB1 HU3-SUB2HU4-SUB1HU5-SUB1HU16-SUB2HU18-SUB1MGT2-SUB1 MGT2-SUB2MGT2-SUB3MGT3-SUB1MGT3-SUB2     |           2h          |          8,25h          |           NO           |
+|      JAVI      | HU2-SUB4 HU3-SUB4HU4-SUB3HU5-SUB4HU16-SUB3HU18-SUB3MGT1-SUB1MGT2-SUB2MGT4-SUB1MGT4-SUB2MGT4-SUB3MGT4-SUB4 |         3,25h         |            9h           |           NO           |
+|     NICOLÁS    |                                 HU2-SUB5 HU3-SUB3HU4-SUB4HU5-SUB3HU18-SUB5                                |         3,25h         |           7,5h          |           NO           |
+|     CARLOS     |                           HU2-SUB2 HU3-SUB1   HU4-SUB2HU5-SUB2HU16-SUB1 HU18-SUB2                         |         3,25h         |          8,25h          |           NO           |
+|     JUANMA     |                            HU2-SUB3HU3-SUB5 HU4-SUB5HU4-SUB6 HU16-SUB4HU18-SUB4                           |         4,25h         |            9h           |           NO           |
+
+La suma de todas las estimaciones de esfuerzo dan un total de 32 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
+
+<!--EndFragment-->
+
+<!--EndFragment-->
+
