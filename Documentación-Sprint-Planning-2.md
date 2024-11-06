@@ -193,11 +193,10 @@ Desarrollar las funcionalidades, el HTML y el CSS de interacción con contenido 
     - **SB6-HU19. Establecer conexión con la base de datos.:** 15 minutos. Asignación: Nicolás Benito Benito.
 
 
-<!--StartFragment-->
+## **Estimación del trabajo**
 
 Esta tabla especifica el tiempo necesario para realizar cada historia de usuario así como para las tareas de la gestión del sprint y refinamiento del backlog:
 
-<!--StartFragment-->
 
 |                               |         |         |         |         |         |         |                |
 | ----------------------------- | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :------------: |
@@ -240,8 +239,4 @@ Las tareas a realizar cada día son: 
 |     JUANMA     |                            HU2-SUB3HU3-SUB5 HU4-SUB5HU4-SUB6 HU16-SUB4HU18-SUB4                           |         4,25h         |            9h           |           NO           |
 
 La suma de todas las estimaciones de esfuerzo dan un total de 32 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
-
-<!--EndFragment-->
-
-<!--EndFragment-->
 
