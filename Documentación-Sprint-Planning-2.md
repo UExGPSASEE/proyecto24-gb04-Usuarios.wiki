@@ -383,6 +383,7 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 
 
+
 QUEDAN EL SPRINT PLANNING TABLA 
 Sprint review 
 Sprint retrospective
