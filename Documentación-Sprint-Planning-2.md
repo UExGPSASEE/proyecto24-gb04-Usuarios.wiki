@@ -414,11 +414,6 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 <!--StartFragment-->
 
-|   |
-| - |
-|   |
-
-
 ## **Actas de reunión**
 
 <!--StartFragment-->
@@ -434,13 +429,6 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 | • Sprint review del primer sprint. <br/>• Sprint retrospective del primer sprint. <br/>• Sprint planning del segundo sprint. <br/>• Documentación guía de estilos para CSS en la wiki.                                                                                      |
 | **CONCLUSIONES/CORRECCIONES A REALIZAR**                                                                                                                                                                                                                     |
 | • Añadir feature a la rama de gitHub, para tener las tareas agrupadas. <br/>• Poner las horas que se ha tardado en cada tarea en Jira. <br/>• Mirar vídeo de los commits. <br/>• Correo al profesor para saber qué hacer con los commits ya realizados y no pasados a Jira. |
-
-\
-\
-\
-\
-\
-\
 
 
 |                                                                                                                                                                                                                                                                                                                                                                                                                                        |
