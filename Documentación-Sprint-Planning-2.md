@@ -240,8 +240,117 @@ Las tareas a realizar cada día son: 
 
 La suma de todas las estimaciones de esfuerzo dan un total de 32 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
 
+## **Definición del Criterio de Hecho**
+
+Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben seguir estos criterios de aceptación.
+
+1. **HU2. Visualizar contenido.** 
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para la visualización del perfil y los vídeos. 
+
+   - Manejo de errores.
+
+   - Código revisado y aprobado en la revisión de pares.
+
+   - Documentación actualizada sobre la funcionalidad de visualización de contenido.
+
+   - Demostración de la funcionalidad en el entorno de pruebas.
+
+   - Optimización del rendimiento completada y validada.
+
+2. **HU3. Subir vídeos.**  
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para subir vídeos.
+
+   - Validación del formato de vídeo y tamaño, para comprobar que se permiten los formatos soportados y asegurarse de que no supera el tamaño límite.
+
+   - Revisión de código completada y aprobación en la revisión de pares.
+
+   - Gestión de errores y notificaciones para informar al usuario en caso de que el vídeo no tenga el formato o tamaño adecuado.
+
+   - Documentación actualizada sobre la funcionalidad de subida de vídeos. 
+
+   - Pruebas de rendimiento realizadas y demostración en el entorno de pruebas realizadas. 
+
+3. **HU4. Escribir comentarios.** 
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para la funcionalidad de escribir y enviar comentarios. 
+
+   - Validación de la longitud del comentario.
+
+   - Manejo de errores para el caso de que el comentario no pueda enviarse o exceda el tamaño permitido. 
+
+   - Código revisado y aprobada la revisión de pares.
+
+   - Documentación actualizada.
+
+   - Pruebas de rendimiento y de aceptación de usuario completadas y aprobadas.
+
+   - Demostración en el entorno de pruebas. 
+
+4. **HU5. Previsualizar contenido.** 
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para la funcionalidad de previsualizar contenido. 
+
+   - Validación del tiempo de previsualización para asegurar que el vídeo se reproduzca entre 5 y 10 segundos al pasar el cursor sobre la miniatura.
+
+   - Funcionalidad de clic en la previsualización para redirigir al usuario a la ventana de reproducción del vídeo. 
+
+   - Código revisado y aprobada la revisión de pares.
+
+   - Documentación actualizada.
+
+   - Pruebas de rendimiento y de aceptación de usuario completadas y aprobadas.
+
+   - Demostración en el entorno de pruebas. 
+
+5. **HU16. Ver los comentarios.** 
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para la funcionalidad de ver los comentarios. 
+
+   - Verificación de carga rápida de los comentarios.
+
+   - Gestión de errores y notificaciones para informar al usuario en caso de error. 
+
+   - Código revisado y aprobada la revisión de pares.
+
+   - Documentación actualizada.
+
+   - Pruebas de rendimiento y de aceptación de usuario completadas y aprobadas.
+
+   - Demostración en el entorno de pruebas. 
+
+6. **HU18. Editar datos vídeo.** 
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para la funcionalidad de editar los datos del vídeo. 
+
+   - Validación de los campos editables, para asegurar que se cumplen los requisitos. 
+
+   - Gestión de errores y notificaciones para informar al usuario en caso de error. 
+
+   - Código revisado y aprobada la revisión de pares.
+
+   - Documentación actualizada.
+
+   - Pruebas de rendimiento y de aceptación de usuario completadas y aprobadas.
+
+   - Demostración en el entorno de pruebas. 
+
+7. **HU19. Dar me gusta.** 
+
+   - Pruebas unitarias y de integración realizadas y aprobadas para la funcionalidad de dar “me gusta” a un vídeo. 
+
+   - Validación de la interacción para asegurar que el usuario pueda dar “me gusta”, se actualice el contador de “me gusta” en tiempo real y cambie visualmente el botón. 
+
+   - Código revisado y aprobada la revisión de pares.
+
+   - Documentación actualizada.
+
+   - Pruebas de rendimiento y de aceptación de usuario completadas y aprobadas.
+
+   - Demostración en el entorno de pruebas.
+
 
 QUEDAN EL SPRINT PLANNING TABLA 
-DoD 
 Sprint review 
 Sprint retrospective
