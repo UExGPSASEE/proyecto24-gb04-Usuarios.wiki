@@ -412,6 +412,54 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 <!--EndFragment-->
 
+<!--StartFragment-->
 
-Sprint review 
+|   |
+| - |
+|   |
+
+
+## **Actas de reunión**
+
+<!--StartFragment-->
+
+|                                                                                                                                                                                                                                                              |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **ACTA DE REUNIÓN**                                                                                                                                                                                                                                          |
+| **FECHA**                                                                                                                                                                                                                                                    |
+| 04/11/24 - 17:30                                                                                                                                                                                                                                             |
+| **INTEGRANTES**                                                                                                                                                                                                                                              |
+| • Nicolás Benito Benito<br/>• Javier Chacón Milán<br/>• Carlos García Sánchez<br/>• Milagros Tejado García <br/>• Juan Manuel Mayo Beltrán                                                                                                                                                             |
+| **TEMAS A TRATAR**                                                                                                                                                                                                                                           |
+| • Sprint review del primer sprint. <br/>• Sprint retrospective del primer sprint. <br/>• Sprint planning del segundo sprint. <br/>• Documentación guía de estilos para CSS en la wiki.                                                                                      |
+| **CONCLUSIONES/CORRECCIONES A REALIZAR**                                                                                                                                                                                                                     |
+| • Añadir feature a la rama de gitHub, para tener las tareas agrupadas. <br/>• Poner las horas que se ha tardado en cada tarea en Jira. <br/>• Mirar vídeo de los commits. <br/>• Correo al profesor para saber qué hacer con los commits ya realizados y no pasados a Jira. |
+
+\
+\
+\
+\
+\
+\
+
+
+|                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **ACTA DE REUNIÓN**                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| **FECHA**                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| 06/11/24 - 17:30                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| **INTEGRANTES**                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| • Nicolás Benito Benito<br/>• Javier Chacón Milán<br/>• Carlos García Sánchez<br/>• Milagros Tejado García <br/>• Juan Manuel Mayo Beltrán                                                                                                                                                                                                                                                                                                          |
+| **TEMAS A TRATAR**                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| • Solucionar vinculación de commits con Jira<br/>• Preparar el repositorio remoto<br/>• Comenzar con Sprint 2 tras finalizar el 1 en Jira<br/>• Creación de un nuevo repositorio para el componente de vídeos<br/>• Revisión de HTML y CSS creados                                                                                                                                                                                                         |
+| **CONCLUSIONES/CORRECCIONES A REALIZAR**                                                                                                                                                                                                                                                                                                                                                                                               |
+| • Tras la aclaración con el profesorado, se nos indicó realizar de nuevo los commits en el repositorio remoto vinculando adecuadamente con Jira.<br/>• El repositorio remoto deberá tener los nombres de ramas y mensajes de commits como es indicado en las prácticas.<br/>• Crear un nuevo repositorio para el componente de vídeos y añadir a los miembros del equipo• Comprobar que se cumple la guía para estilos en los css y html creados |
+
+<!--EndFragment-->
+
+<!--EndFragment-->
+
+
+Terminar Sprint review 
 Sprint retrospective
+Terminar Actas de reunión
