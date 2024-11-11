@@ -28,7 +28,7 @@ Desarrollar las funcionalidades, el HTML y el CSS de interacción con contenido 
 
     - **SUB5-HU2. Optimizar el rendimiento de la carga del contenido:** 1 hora. Asignación: Nicolás Benito Benito. 
 
-- **H3. Subir vídeos.** 
+- **HU3. Subir vídeos.** 
 
   - Descripción: Como usuario me gustaría poder subir videos a mi perfil.
 
@@ -232,11 +232,11 @@ Las tareas a realizar cada día son: 
 |                |                                                                                                           |                       |                         |                        |
 | :------------: | :-------------------------------------------------------------------------------------------------------: | :-------------------: | :---------------------: | :--------------------: |
 | **Integrante** |                                          **Subtareas a realizar**                                         | **Esfuerzo empleado** | **Esfuerzo disponible** | **¿Excede capacidad?** |
-|      MILA      |     HU2-SUB1 HU3-SUB2HU4-SUB1HU5-SUB1HU16-SUB2HU18-SUB1MGT2-SUB1 MGT2-SUB2MGT2-SUB3MGT3-SUB1MGT3-SUB2     |           2h          |          8,25h          |           NO           |
-|      JAVI      | HU2-SUB4 HU3-SUB4HU4-SUB3HU5-SUB4HU16-SUB3HU18-SUB3MGT1-SUB1MGT2-SUB2MGT4-SUB1MGT4-SUB2MGT4-SUB3MGT4-SUB4 |         3,25h         |            9h           |           NO           |
-|     NICOLÁS    |                                 HU2-SUB5 HU3-SUB3HU4-SUB4HU5-SUB3HU18-SUB5                                |         3,25h         |           7,5h          |           NO           |
-|     CARLOS     |                           HU2-SUB2 HU3-SUB1   HU4-SUB2HU5-SUB2HU16-SUB1 HU18-SUB2                         |         3,25h         |          8,25h          |           NO           |
-|     JUANMA     |                            HU2-SUB3HU3-SUB5 HU4-SUB5HU4-SUB6 HU16-SUB4HU18-SUB4                           |         4,25h         |            9h           |           NO           |
+|      MILA      |     HU2-SUB1 HU3-SUB2HU4-SUB1HU5-SUB1HU16-SUB2HU18-SUB1MGT2-SUB1 MGT2-SUB2MGT2-SUB3MGT3-SUB1MGT3-SUB2     |         5.25h         |          8,25h          |           NO           |
+|      JAVI      | HU2-SUB4 HU3-SUB4HU4-SUB3HU5-SUB4HU16-SUB3HU18-SUB3MGT1-SUB1MGT2-SUB2MGT4-SUB1MGT4-SUB2MGT4-SUB3MGT4-SUB4 |         7,55h         |            9h           |           NO           |
+|     NICOLÁS    |                                 HU2-SUB5 HU3-SUB3HU4-SUB4HU5-SUB3HU18-SUB5                                |         5,30h         |           7,5h          |           NO           |
+|     CARLOS     |                           HU2-SUB2 HU3-SUB1   HU4-SUB2HU5-SUB2HU16-SUB1 HU18-SUB2                         |         3,15h         |          8,25h          |           NO           |
+|     JUANMA     |                            HU2-SUB3HU3-SUB5 HU4-SUB5HU4-SUB6 HU16-SUB4HU18-SUB4                           |          7h           |            9h           |           NO           |
 
 La suma de todas las estimaciones de esfuerzo dan un total de 32 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
 
