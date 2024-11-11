@@ -89,19 +89,15 @@ Esta tabla especifica el tiempo necesario para realizar cada historia de usuario
 |                               |         |         |         |         |         |         |                |
 | ----------------------------- | :-----: | :-----: | :-----: | :-----: | :-----: | :-----: | :------------: |
 | **HU**                        | **SB1** | **SB2** | **SB3** | **SB4** | **SB5** | **SB6** | **HORA/TAREA** |
-| HU2. Visualizar contenido.    |   30m   |   30m   |    2h   |    1h   |    1h   |         |       5h       |
-| HU3. Subir vídeos.            |   30m   |   30m   |  1h 30m |   30m   |    1h   |         |       4h       |
-| HU4. Escribir comentarios     |   45m   |   45m   |  1h 30m |   30m   |   30m   |    1h   |       5h       |
-| HU5. Previsualizar contenido. |   30m   |   30m   |  1h 30m |   30m   |         |         |       3h       |
-| HU16. Ver los comentarios.    |   30m   |   30m   |   30m   |  1h 30m |         |         |       3h       |
-| HU18. Editar datos vídeo.     |   30m   |   30m   |    2h   |   1h    |    1h   |         |       5h       |
-| HU19. Dar me gusta.           |   30m   |   30m   |    1h   |   15m   |   30m   |   15m   |       3h       |
+| HU1. Registro Usuario         |   45m   |   45m   |    1h   |   45m   |   30m   |  1h 15m |       5h       |
+| HU21. Editar Perfil           |   30m   |   30m   |   45m   |   30m   |   30m   |  1h 15m |       4h       |
+| HU6. Seguir Perfiles          |   30m   |   45m   |   45m   |    1h   |   30m   |  1h 30m |       5h       |
 | **MGT**                       | **SB1** | **SB2** | **SB3** | **SB4** | **SB5** | **SB6** | **HORA/TAREA** |
 | MGT1-Refinamiento del Backlog |   30m   |   30m   |    -    |    -    |    -    |    -    |       1h       |
 | MGT2-Planificación del sprint |   10m   |   25m   |   25m   |    -    |    -    |    -    |       1h       |
 | MGT3-Revisión del sprint      |   30m   |   30m   |    -    |    -    |    -    |    -    |       1h       |
 | MGT4-Retrospectiva del sprint |   15m   |   15m   |   15m   |   15m   |    -    |    -    |       1h       |
-| **TOTAL HORAS**               |   32h   |         |         |         |         |         |                |
+| **TOTAL HORAS**               |   18h   |         |         |         |         |         |                |
 
 * **Capacidad del equipo:** Las horas totales por día es de 14 horas por lo que las horas de cada sprint dedicadas al proyecto serán 42 horas.
 
@@ -120,11 +116,11 @@ Las tareas a realizar cada día son:
 |                |                                                                                                           |                       |                         |                        |
 | :------------: | :-------------------------------------------------------------------------------------------------------: | :-------------------: | :---------------------: | :--------------------: |
 | **Integrante** |                                          **Subtareas a realizar**                                         | **Esfuerzo empleado** | **Esfuerzo disponible** | **¿Excede capacidad?** |
-|      MILA      |     HU2-SUB1 HU3-SUB2HU4-SUB1HU5-SUB1HU16-SUB2HU18-SUB1MGT2-SUB1 MGT2-SUB2MGT2-SUB3MGT3-SUB1MGT3-SUB2     |           2h          |          8,25h          |           NO           |
-|      JAVI      | HU2-SUB4 HU3-SUB4HU4-SUB3HU5-SUB4HU16-SUB3HU18-SUB3MGT1-SUB1MGT2-SUB2MGT4-SUB1MGT4-SUB2MGT4-SUB3MGT4-SUB4 |         3,25h         |            9h           |           NO           |
-|     NICOLÁS    |                                 HU2-SUB5 HU3-SUB3HU4-SUB4HU5-SUB3HU18-SUB5                                |         3,25h         |           7,5h          |           NO           |
-|     CARLOS     |                           HU2-SUB2 HU3-SUB1   HU4-SUB2HU5-SUB2HU16-SUB1 HU18-SUB2                         |         3,25h         |          8,25h          |           NO           |
-|     JUANMA     |                            HU2-SUB3HU3-SUB5 HU4-SUB5HU4-SUB6 HU16-SUB4HU18-SUB4                           |         4,25h         |            9h           |           NO           |
+|      MILA      |                    MGT2-SUB1/MGT2-SUB2/MGT2-SUB3/MGT3-SUB1/MGT3-SUB2                                      |           2h          |          8,25h          |           NO           |
+|      JAVI      |           HU1-SUB1/HU1-SUB2/HU21-SUB3/MGT1-SUB1/MGT2-SUB2/MGT4-SUB1/MGT4-SUB2/MGT4-SUB3/MGT4-SUB4         |         3,25h         |            9h           |           NO           |
+|     NICOLÁS    |                                 HU1-SUB6/HU21-SUB5/HU6-SUB1/HU6-SUB2/HU6-SUB4                             |         3,25h         |           7,5h          |           NO           |
+|     CARLOS     |                                HU1-SUB5/HU21-SUB1/HU21-SUB2/HU21-SUB6/HU6-SUB5                            |         3,25h         |          8,25h          |           NO           |
+|     JUANMA     |                               HU1-SUB3/HU1-SUB4/HU21-SUB5/HU6-SUB3/HU6-SUB6                               |         4,25h         |            9h           |           NO           |
 
 
 La suma de todas las estimaciones de esfuerzo dan un total de 18 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
