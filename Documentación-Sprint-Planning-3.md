@@ -98,7 +98,7 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
   - Desglose por tareas: 
 
-    - **SUB1-HU5. Creación del HTML asociado**: 30 minutos. Asignación: Milagros Tejado García. 
+    - **SUB1-HU13. Creación del HTML asociado**: 30 minutos. Asignación: Milagros Tejado García. 
 
     - **SUB2-HU13. Aplicar CSS asociado** 30 minutos. Asignación: Carlos García Sánchez.
 
@@ -107,94 +107,125 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
     - **SUB4-HU13. Conectar backend y frontend:** 1 hora. Asignación: Javier Chacón Milán. 
     - **SSUB5-HU13. Crear la base de datos y tablas:** 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
 
-- **HU16. Ver los comentarios..** 
+- **HU14. Ordenación por género.** 
 
-  - Descripción: Como usuario me gustaría ver los comentarios que tiene el vídeo.
+  - Descripción: Como usuario me gustaría que apareciesen los vídeos ordenados por género.
 
   - Criterios de aceptación: 
 
-    - El usuario debe poder acceder a los comentarios.  
-
-    - El usuario debe poder visualizar los comentarios.  
-
-    - Los comentarios se deben cargar de forma rápida y sin problemas. 
+    - El usuario debe poder seleccionar y visualizar los vídeos por género específicos que desee.   
 
   - Puntos de historia o estimación: 3 horas. 
 
   - Desglose por tareas: 
 
-    - **SUB1-HU16. Diseñar el HTML asociado**: 45 minutos. Asignación: Carlos García Sánchez. 
+    - **SUB1-HU14. Diseñar el HTML asociado**: 30 minutos. Asignación: Carlos García Sánchez. 
 
-    - **SUB2-HU16. Realizar el CSS asociado:** 45 minutos. Asignación: Milagros Tejado García.
+    - **SUB2-HU14. Aplicar CSS asociado:** 30 minutos. Asignación: Milagros Tejado García.
 
-    - **SUB3-HU4. Desarrollo de las tareas de los endpoint:** 1 hora. Asignación: Javier Chacón Milán.  
+    - **SUB3-HU14. Desarrollo del backend** 1 hora. Asignación: Javier Chacón Milán.  
 
-    - **SUB4-HU16. Conectar frontend y backend:** 30 minutos. Asignación: Juan Manuel Mayo Beltrán. 
+    - **SUB4-HU16. Conectar frontend y backend:** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
+ 
+    - **SUB5-HU14. Crear la base de datos y tablas :** 30 minutos. Asignación: Juan Manuel Mayo Beltrán. 
 
-* **HU18. Editar datos vídeo.**
+- **HU15. Ver los “me gusta”.**
 
-  - Descripción: Como usuario quiero poder editar los datos de un video que he subido.
+  - Descripción: Como usuario me gustaría poder ver los me gustas que tiene el vídeo.
 
   - Criterios de aceptación: 
 
-    - El usuario debe poder acceder a la edición de datos. 
+    - El usuario debe poder visualizar el contador de “me gusta”.
+ 
+    - El usuario debe poder visualizar en tiempo real los “me gusta”.
 
-    - El usuario debe poder modificar los campos editables. 
-
-    - El sistema debe validar los campos.
-
-    - Se deben guardar los cambios realizados. 
-
-    - Cuando se terminen de editar se debe poner un mensaje de éxito o fracaso si no se han validado.  
-
-  - Puntos de historia o estimación: 5 horas. 
+  - Puntos de historia o estimación: 3 horas. 
 
   - Desglose por tareas: 
 
-    - **SUB1-HU18. Crear código HTML asociado**: 30 minutos. Asignación: Milagros Tejado García. 
+    - **SB1-HU15. Diseñar el html para gestionar un contador de 'me gustas':**: 30 minutos. Asignación: Milagros Tejado García. 
 
-    - **SUB2-HU18. Aplicar estilo CSS asociado:** 30 minutos. Asignación: Carlos García Sánchez. 
+    - **SB2-HU15. Aplicar estilo css:** 30 minutos. Asignación: Carlos García Sánchez. 
 
-    - **SUB3-HU18. Desarrollo del backend para editar los datos del vídeo:** 2 horas. Asignación: Javier Chacón Milán.
+    - **SB3-HU15. Creación del Back-End para obtener el número de 'me gustas':** 1 horas. Asignación: Javier Chacón Milán.
 
-    - **SUB4-HU18. Conectar el frontend con el backend:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
+    - **SB4-HU15. Gestión de la base de datos:** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
 
-    - **SUB5-HU18. Crear la base de datos y las tablas:** 1 hora. Asignación: Nicolás Benito Benito.
+    - **SB5-HU15. Conexión del Front-End con el Back-End:** 30 minutos. Asignación: Nicolás Benito Benito.
 
-* **HU19. Dar me gusta.**
+- **HU17. Recomendación de vídeos.**
 
-  - Descripción: Como usuario quiero dar me  gusta sobre los vídeos que visualice.
+  - Descripción: Como usuario, me gustaría que el sistema me recomendara videos basados en mi historial de visualizaciones, para facilitar descubrir contenido nuevo.
 
   - Criterios de aceptación: 
 
-    - El usuario debe poder acceder al botón “me gusta”. 
+    - Se debe poder generar recomendaciones basadas en el historial.
+ 
+    - Las recomendaciones deben de ser diversas. 
 
-    - El usuario debe poder dar “me gusta” a un vídeo haciendo clic en el botón correspondiente. 
-
-    - El usuario debe poder quitar el “me gusta”.
-
-    - Se debe poder visualizar el número de “me gusta”. 
-
-    - Después de dar “me gusta” debe aparecer un cambio visual en el botón para saber si le has dado “me gusta” o no.  
-
+    - El usuario debe poder ver las recomendaciones
+  
   - Puntos de historia o estimación: 3 horas. 
 
   - Desglose por tareas: 
 
     - **SB1-HU19. Creación del html correspondiente**: 30 minutos. Asignación: Carlos García Sánchez. 
 
-    - **SB2-HU19. Aplicar estilo css para el botón de 'me gusta':** 30 minutos. Asignación: Milagros Tejado García. 
+    - **SB2-HU19. Aplicar estilo css asociado:** 30 minutos. Asignación: Milagros Tejado García. 
 
-    - **SB3-HU19. Gestionar la ruta en el Back-End para manejar la solicitud de 'me gusta':** 1 hora. Asignación: Javier Chacón Milán.
+    - **SUB3-HU17. Crear backend y conectar con frontend:** 1 hora. Asignación: Javier Chacón Milán.
 
-    - **SB4-HU19. Gestionar la base de datos:** 15 minutos. Asignación: Juan Manuel Mayo Beltrán.
+    - **SUB4-HU17. Crear base de datos y tablas: ** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
 
-    - **SB5-HU19. Creación de las Tablas de la BD:** 30 minutos. Asignación: Nicolás Benito Benito.
+- **HU17. Recomendación de vídeos.**
 
-    - **SB6-HU19. Establecer conexión con la base de datos.:** 15 minutos. Asignación: Nicolás Benito Benito.
+  - Descripción: Como usuario, me gustaría que el sistema me recomendara videos basados en mi historial de visualizaciones, para facilitar descubrir contenido nuevo.
 
+  - Criterios de aceptación: 
+
+    - Se debe poder generar recomendaciones basadas en el historial.
+ 
+    - Las recomendaciones deben de ser diversas. 
+
+    - El usuario debe poder ver las recomendaciones
+  
+  - Puntos de historia o estimación: 3 horas. 
+
+  - Desglose por tareas: 
+
+    - **SB1-HU19. Creación del html correspondiente**: 30 minutos. Asignación: Carlos García Sánchez. 
+
+    - **SB2-HU19. Aplicar estilo css asociado:** 30 minutos. Asignación: Milagros Tejado García. 
+
+    - **SUB3-HU17. Crear backend y conectar con frontend:** 1 hora. Asignación: Javier Chacón Milán.
+
+    - **SUB4-HU17. Crear base de datos y tablas: ** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
+
+- **HU20. Motor de búsqueda**
+
+  - Descripción: Como usuario quiero poder utilizar un motor de búsqueda para poder buscar contenidos por su título.
+
+  - Criterios de aceptación: 
+
+    - El usuario debe poder buscar por título.  
+ 
+  - Puntos de historia o estimación: 5 horas. 
+
+  - Desglose por tareas: 
+
+    - **SB1-HU20. Diseño del html para el campo de búsqueda:**: 30 minutos. Asignación: Carlos García Sánchez. 
+
+    - **SB2-HU20. Aplicación de estilo css para la barra de búsqueda:** 30 minutos. Asignación: Milagros Tejado García. 
+
+    - **SB3-HU20. Creación del Back-End para manejar las solicitudes de búsqueda:** 2 hora. Asignación: Javier Chacón Milán.
+
+    - **SB4-HU20. Gestión de la base de datos:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
+
+  - **SB5-HU20. Conexión del Front-End con el Back-End:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
 
 ## **Estimación del trabajo**
 
 Esta tabla especifica el tiempo necesario para realizar cada historia de usuario así como para las tareas de la gestión del sprint y refinamiento del backlog:
+
+# **FALTA A PARTIR DE AQUI**
 
