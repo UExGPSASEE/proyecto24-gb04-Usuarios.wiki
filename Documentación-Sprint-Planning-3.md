@@ -77,25 +77,22 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - **SUB2-HU4. Crear CSS** 30 minutos. Asignación: Carlos García Sánchez.
 
-    - **SUB3-HU4. Desarrollo de las tareas de los endpoint:** 1 hora. Asignación: Javier Chacón Milán.  
+    - **SUB3-HU4. SUB3-HU12. Crear/Modificar API para obtener historial:** 2 horas. Asignación: Javier Chacón Milán.  
 
-    - **SUB4-HU4. Creación de la BD asociada:** 30 minutos. Asignación: Nicolás Benito Benito.
+    - **SUB4-HU12. Conectar el Front-End con el Back-End::** 1 hora. Asignación: Nicolás Benito Benito.
 
-    - **SUB5-HU4. Creación de las Tablas de la BD:** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
+    - **SUB5-HU12. Implementar almacenamiento y gestión del historial en el Back-End:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
 
-    - **SUB6-HU6. SUB6-HU4. Establecimiento de la conexión con la BD asociada:** 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
 
-- **HU5. Previsualizar contenido.**
+- **HU13. Ver visualizaciones.**
 
-  - Descripción: Como usuario  me gustaría previsualizar el contenido para decidir si consumirlo.
+  - Descripción: Como usuario me gustaría poder ver las visualizaciones que tiene el vídeo
 
   - Criterios de aceptación: 
 
-    - El usuario debe poder pasar el cursor sobre miniaturas de los vídeos para activar la previsualización.  
+    -El usuario debe poder ver el contador de visualizaciones.  
 
-    - El vídeo debe reproducirse 5 o 10 segundos, automáticamente sin que el usuario tenga que hacer clic.  
-
-    - Si el usuario hace clic en la previsualización, el vídeo se reproducirá en la pantalla de reproducción. 
+    -El usuario debe poder ver las actualizaciones en tiempo real.
 
   - Puntos de historia o estimación: 3 horas. 
 
@@ -103,13 +100,14 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - **SUB1-HU5. Creación del HTML asociado**: 30 minutos. Asignación: Milagros Tejado García. 
 
-    - **SUB2-HU5. Creación de la hoja de estilo CSS asociada:** 30 minutos. Asignación: Carlos García Sánchez.
+    - **SUB2-HU13. Aplicar CSS asociado** 30 minutos. Asignación: Carlos García Sánchez.
 
-    - **SUB3-HU5. Desarrollo de las tareas de los endpoint:** 1 hora y 30 minutos. Asignación: Nicolás Benito Benito.
+    - **SUB3-HU13. Desarrollo del backend:** 2 horas . Asignación: Nicolás Benito Benito.
 
-    - **SUB4-HU5. Establecimiento de la conexión con la BD asociada:** 30 minutos. Asignación: Javier Chacón Milán. 
+    - **SUB4-HU13. Conectar backend y frontend:** 1 hora. Asignación: Javier Chacón Milán. 
+    - **SSUB5-HU13. Crear la base de datos y tablas:** 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
 
-* **HU16. Ver los comentarios..** 
+- **HU16. Ver los comentarios..** 
 
   - Descripción: Como usuario me gustaría ver los comentarios que tiene el vídeo.
 
