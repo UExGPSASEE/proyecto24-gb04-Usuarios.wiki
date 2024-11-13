@@ -11,11 +11,11 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
   - Criterios de aceptación: 
 
-    -El usuario debe poder visualizar la lista de vídeos. 
+    - El usuario debe poder visualizar la lista de vídeos. 
 
-    -El usuario debe poder visualizar los vídeos ordenados por el top.
+    - El usuario debe poder visualizar los vídeos ordenados por el top.
 
-    -El usuario debe poder interaccionar con cada vídeo del top.
+    - El usuario debe poder interaccionar con cada vídeo del top.
  
 
   - Puntos de historia o estimación: 3 horas. 
@@ -39,9 +39,9 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - El usuario debe poder ver las recomendaciones basadas en los vídeos visualizados. 
 
-    -Se deben actualizar las recomendaciones según los vídeos que vaya viendo.Se deben actualizar las recomendaciones según los vídeos que vaya viendo. 
+    - Se deben actualizar las recomendaciones según los vídeos que vaya viendo.Se deben actualizar las recomendaciones según los vídeos que vaya viendo. 
 
-    -Debe haber diversidad en las recomendaciones. 
+    - Debe haber diversidad en las recomendaciones. 
 
   - Puntos de historia o estimación: 3 horas. 
 
@@ -90,9 +90,9 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
   - Criterios de aceptación: 
 
-    -El usuario debe poder ver el contador de visualizaciones.  
+    - El usuario debe poder ver el contador de visualizaciones.  
 
-    -El usuario debe poder ver las actualizaciones en tiempo real.
+    - El usuario debe poder ver las actualizaciones en tiempo real.
 
   - Puntos de historia o estimación: 3 horas. 
 
@@ -105,7 +105,7 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
     - **SUB3-HU13. Desarrollo del backend:** 2 horas . Asignación: Nicolás Benito Benito.
 
     - **SUB4-HU13. Conectar backend y frontend:** 1 hora. Asignación: Javier Chacón Milán. 
-    - **SSUB5-HU13. Crear la base de datos y tablas:** 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
+    - **SUB5-HU13. Crear la base de datos y tablas:** 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
 
 - **HU14. Ordenación por género.** 
 
@@ -153,29 +153,6 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - **SB5-HU15. Conexión del Front-End con el Back-End:** 30 minutos. Asignación: Nicolás Benito Benito.
 
-- **HU17. Recomendación de vídeos.**
-
-  - Descripción: Como usuario, me gustaría que el sistema me recomendara videos basados en mi historial de visualizaciones, para facilitar descubrir contenido nuevo.
-
-  - Criterios de aceptación: 
-
-    - Se debe poder generar recomendaciones basadas en el historial.
- 
-    - Las recomendaciones deben de ser diversas. 
-
-    - El usuario debe poder ver las recomendaciones
-  
-  - Puntos de historia o estimación: 3 horas. 
-
-  - Desglose por tareas: 
-
-    - **SB1-HU19. Creación del html correspondiente**: 30 minutos. Asignación: Carlos García Sánchez. 
-
-    - **SB2-HU19. Aplicar estilo css asociado:** 30 minutos. Asignación: Milagros Tejado García. 
-
-    - **SUB3-HU17. Crear backend y conectar con frontend:** 1 hora. Asignación: Javier Chacón Milán.
-
-    - **SUB4-HU17. Crear base de datos y tablas: ** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
 
 - **HU17. Recomendación de vídeos.**
 
@@ -199,7 +176,7 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - **SUB3-HU17. Crear backend y conectar con frontend:** 1 hora. Asignación: Javier Chacón Milán.
 
-    - **SUB4-HU17. Crear base de datos y tablas: ** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
+    - **SUB4-HU17. Crear base de datos y tablas:** 30 minutos. Asignación: Juan Manuel Mayo Beltrán.
 
 - **HU20. Motor de búsqueda**
 
@@ -221,7 +198,7 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - **SB4-HU20. Gestión de la base de datos:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
 
-  - **SB5-HU20. Conexión del Front-End con el Back-End:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
+    - **SB5-HU20. Conexión del Front-End con el Back-End:** 1 hora. Asignación: Juan Manuel Mayo Beltrán.
 
 ## **Estimación del trabajo**
 
@@ -229,3 +206,4 @@ Esta tabla especifica el tiempo necesario para realizar cada historia de usuario
 
 # **FALTA A PARTIR DE AQUI**
 
+ADEMAS HAY QUE TERMINAR EL SPRINT 1 DEL DRIVE PUESTO QUE FALTA OTRA TABLA MÁS Y ADEMAS DE LOS CRITERIOS DE HECHO DOD
