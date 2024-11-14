@@ -153,8 +153,6 @@ Desarrollar las funcionalidades, el HTML y el CSS de la página principal, basad
 
     - **SB5-HU15. Conexión del Front-End con el Back-End:** 30 minutos. Asignación: Juan Manuel Mayo Beltrán. 
 
-\
-
 
 - **HU17. Recomendación de vídeos.**
 
@@ -244,8 +242,6 @@ Las tareas a realizar cada día son: 
 
 **Sábado:** Se implementará el html, css y backend de las historias de usuario que tienen que ver con la ordenación por género, ver los “me gusta”, la recomendación de vídeos y el motor de búsqueda. 
 
-\
-
 
 |                |                                                                                                                                          |                       |                         |                        |
 | :------------: | :--------------------------------------------------------------------------------------------------------------------------------------: | :-------------------: | :---------------------: | :--------------------: |
@@ -256,17 +252,13 @@ Las tareas a realizar cada día son: 
 |     CARLOS     |                         HU10-SUB1HU11-SUB2HU12-SUB1HU13-SUB2HU14-SUB1HU15-SUB1HU17-SUB2HU17-SUB3HU20-SUB1HU20-SUB3                       |          7,5h         |          8,25h          |           NO           |
 |     JUANMA     |                                      HU10-SUB3HU11-SUB3HU12-SUB4HU13-SUB3HU14-SUB4HU15-SUB5HU20-SUB5                                     |           7h          |            9h           |           NO           |
 
-\
 
 
 La suma de todas las estimaciones de esfuerzo dan un total de 34 horas y la suma del esfuerzo disponible es de 42 horas. Por tanto se puede asegurar que la suma de las estimaciones no supera la capacidad del equipo.
 
-\
-
 
 <!--EndFragment-->
 
--
 
 <!--EndFragment-->
 
