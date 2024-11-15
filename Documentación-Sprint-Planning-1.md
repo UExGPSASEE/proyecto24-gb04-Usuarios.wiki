@@ -257,11 +257,11 @@ Además, no se han realizado las ramas y los commit de forma correcta, dado que 
 | FECHA                                                                                                                                                                                                 |
 | 21/10/24 - 17:30                                                                                                                                                                                      |
 | INTEGRANTES                                                                                                                                                                                           |
-| • Javier Chacón• Nicolás Benito• Milagros Tejado• Carlos García• Milagros Tejado                                                                                                                      |
+| • Javier Chacón• Nicolás Benito<br/>• Milagros Tejado<br/>• Carlos García                                                                                                                      |
 | TEMAS A TRATAR                                                                                                                                                                                        |
-| • Pulir los aspectos llevados a Jira• Ver si la especificación de tareas y subtareas creadas es correcta• Establecer las asignaciones de subtareas                                                    |
+| • Pulir los aspectos llevados a Jira<br/>• Ver si la especificación de tareas y subtareas creadas es correcta<br/>• Establecer las asignaciones de subtareas                                                    |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                                                                  |
-| • Las subtareas se asignan en la planificación de los sprints. • Preguntar sobre los gráficos en la clase de teoría de mañana. • Criterios de aceptación en la wiki (consultar en la clase también).  |
+| • Las subtareas se asignan en la planificación de los sprints. <br/>• Preguntar sobre los gráficos en la clase de teoría de mañana. <br/>• Criterios de aceptación en la wiki (consultar en la clase también).  |
 
 
 |                                                                                                  |
@@ -270,11 +270,11 @@ Además, no se han realizado las ramas y los commit de forma correcta, dado que 
 | FECHA                                                                                            |
 | 28/10/24 - 17:30                                                                                 |
 | INTEGRANTES                                                                                      |
-| • Javier Chacón• Milagros Tejado • Carlos García• Nicolás Benito                                 |
+| • Javier Chacón<br/>• Milagros Tejado <br/>• Carlos García<br/>• Nicolás Benito                                 |
 | TEMAS A TRATAR                                                                                   |
-| • Comienzo del Sprint Planning• Sincronización de IDE con Git y Github                           |
+| • Comienzo del Sprint Planning<br/>• Sincronización de IDE con Git y Github                           |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                             |
-| • Creada la plantilla del Sprint y subtareas asignadas• Sincronización del IDE con Git realizada |
+| • Creada la plantilla del Sprint y subtareas asignadas<br/>• Sincronización del IDE con Git realizada |
 
 
 |                                                                                                                                                                                                          |
@@ -283,11 +283,11 @@ Además, no se han realizado las ramas y los commit de forma correcta, dado que 
 | FECHA                                                                                                                                                                                                    |
 | 30/10/24 - 10:00                                                                                                                                                                                         |
 | INTEGRANTES                                                                                                                                                                                              |
-| • Javier Chacón• Juan Manuel Mayo Beltrán• Carlos García                                                                                                                                                 |
+| • Javier Chacón<br/>• Juan Manuel Mayo Beltrán<br/>• Carlos García                                                                                                                                                 |
 | TEMAS A TRATAR                                                                                                                                                                                           |
-| • Establecimiento y coordinación del IDE con Git y Github• Establecimiento de conexión entre el frontend y el backend• Reflejar Sprint Planning en la Wiki de Github• Comenzar con las tareas del Sprint |
+| • Establecimiento y coordinación del IDE con Git y Github<br/>• Establecimiento de conexión entre el frontend y el backend<br/>• Reflejar Sprint Planning en la Wiki de Github<br/>• Comenzar con las tareas del Sprint |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                                                                     |
-| • Creada la conexión entre Eclipse IDE y repositorios de Git y Github• Preguntar sobre como pasar los datos del en formato JSON• Sprint Planning reflejado en la Wiki de github                          |
+| • Creada la conexión entre Eclipse IDE y repositorios de Git y Github<br/>• Preguntar sobre como pasar los datos del en formato JSON<br/>• Sprint Planning reflejado en la Wiki de github                          |
 
 
 
@@ -297,9 +297,9 @@ Además, no se han realizado las ramas y los commit de forma correcta, dado que 
 | FECHA                                                                                                                                                                                                                                                                                     |
 | 02/11/24 - 10:30                                                                                                                                                                                                                                                                          |
 | INTEGRANTES                                                                                                                                                                                                                                                                               |
-| • Javier Chacón• Juan Manuel Mayo Beltrán• Milagros Tejado García• Nicolás Benito Benito                                                                                                                                                                                                  |
+| • Javier Chacón<br/>• Juan Manuel Mayo Beltrán<br/>• Milagros Tejado García<br/>• Nicolás Benito Benito                                                                                                                                                                                                  |
 | TEMAS A TRATAR                                                                                                                                                                                                                                                                            |
-| • Crear el HTML correspondiente a HU21-Editar perfiles• Crear CSS correspondiente a HU21-Editar perfiles • Realizar las tareas de end-point para seguir el perfil • Crear base de datos asociada a HU21-Editar perfiles • Crear tablas de base de datos asociada  a HU21-Editar perfiles  |
+| • Crear el HTML correspondiente a HU21-Editar perfiles<br/>• Crear CSS correspondiente a HU21-Editar perfiles <br/>• Realizar las tareas de end-point para seguir el perfil <br/>• Crear base de datos asociada a HU21-Editar perfiles <br/>• Crear tablas de base de datos asociada  a HU21-Editar perfiles  |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                                                                                                                                                      |
 |                                                                                                                                                                                                                                                                                           |
 
@@ -310,7 +310,7 @@ Además, no se han realizado las ramas y los commit de forma correcta, dado que 
 | FECHA                                                                                    |
 | 03/11/24 - 10:30                                                                         |
 | INTEGRANTES                                                                              |
-| • Javier Chacón• Juan Manuel Mayo Beltrán• Milagros Tejado García• Nicolás Benito Benito |
+| • Javier Chacón<br/>• Juan Manuel Mayo Beltrán<br/>• Milagros Tejado García<br/>• Nicolás Benito Benito |
 | TEMAS A TRATAR                                                                           |
 | • Actualizar el estado de “seguido” a “no seguido”                                       |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                     |
