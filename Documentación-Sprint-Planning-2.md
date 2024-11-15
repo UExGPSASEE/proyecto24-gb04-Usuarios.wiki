@@ -477,5 +477,49 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 <!--EndFragment-->
 
+<!--StartFragment-->
 
-Terminar Actas de reunión
+|                                                                                                                       |
+| --------------------------------------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                                                       |
+| FECHA                                                                                                                 |
+| 09/11/24 - 9:00                                                                                                       |
+| INTEGRANTES                                                                                                           |
+| • Javier Chacón<br/>• Milagros Tejado García                                                                               |
+| TEMAS A TRATAR                                                                                                        |
+| • Tareas de microservicios de usuarios. <br/>• Creación de microservicio del frontend.<br/>• Pasar la documentación a la wiki.  |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                  |
+|                                                                                                                       |
+
+|                                                                                                                                                                                                       |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                                                                                                                                       |
+| FECHA                                                                                                                                                                                                 |
+| 21/10/24 - 17:30                                                                                                                                                                                      |
+| INTEGRANTES                                                                                                                                                                                           |
+| • Javier Chacón<br/>• Nicolás Benito• Milagros Tejado<br/>• Carlos García                                                                                                                     |
+| TEMAS A TRATAR                                                                                                                                                                                        |
+| • Pulir los aspectos llevados a Jira<br/>• Ver si la especificación de tareas y subtareas creadas es correcta<br/>• Establecer las asignaciones de subtareas                                                    |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                                                                  |
+| • Las subtareas se asignan en la planificación de los sprints. <br/>• Preguntar sobre los gráficos en la clase de teoría de mañana. <br/>• Criterios de aceptación en la wiki (consultar en la clase también).  |
+
+
+|                                                                        |
+| ---------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                        |
+| FECHA                                                                  |
+| 11/11/24 - 17:30                                                       |
+| INTEGRANTES                                                            |
+| - Javier Chacón
+
+- Milagros Tejado 
+
+- Carlos García
+
+- Nicolás Benito |
+| TEMAS A TRATAR                                                         |
+| * Comienzo del Sprint Planning                                         |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                   |
+|                                                                        |
+
+<!--EndFragment-->
