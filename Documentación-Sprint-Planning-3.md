@@ -400,5 +400,40 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 <!--EndFragment-->
 
+## **Sprint Review**
+
+## **Sprint Retrospective**
+
+## **Actas de reunión**
+<!--StartFragment-->
+
+|                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                                               |
+| FECHA                                                                                                         |
+| 11/11/24 - 17:30                                                                                              |
+| INTEGRANTES                                                                                                   |
+| • Javier Chacón• Milagros Tejado • Carlos García• Nicolás Benito• Juan Manuel Mayo Beltrán                    |
+| TEMAS A TRATAR                                                                                                |
+| • Comienzo del Sprint Planning• Sprint review del segundo sprint. • Sprint retrospective del segundo sprint.  |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                          |
+|                                                                                                               |
+
+
+|                                                                                           |
+| ----------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                           |
+| FECHA                                                                                     |
+| 13/11/24 - 17:30                                                                          |
+| INTEGRANTES                                                                               |
+| • Javier Chacón• Nicolás Benito• Milagros Tejado• Carlos García• Juan Manuel Mayo Beltrán |
+| TEMAS A TRATAR                                                                            |
+| • Crear HTML y CSS de todas las tareas                                                    |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
+| • Se han creado los HTML y CSS de todas las tareas.                                       |
+
+<!--EndFragment-->
+
+
 FALTA EN EL SPRINT 3: SPRINT RETROSPECTIVE, LAS DEMÁS ACTAS DE REUNIÓN Y SPRINT REVIEW
 ADEMAS HAY QUE TERMINAR EL SPRINT 1 DEL DRIVE PUESTO QUE FALTA OTRA TABLA MÁS Y ADEMAS DE LOS CRITERIOS DE HECHO DOD
