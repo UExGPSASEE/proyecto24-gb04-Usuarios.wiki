@@ -251,19 +251,6 @@ Además, no se han realizado las ramas y los commit de forma correcta, dado que 
 ## **Actas de reunión**
 <!--StartFragment-->
 
-|                                                                                                                                                                                                       |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ACTA DE REUNIÓN                                                                                                                                                                                       |
-| FECHA                                                                                                                                                                                                 |
-| 21/10/24 - 17:30                                                                                                                                                                                      |
-| INTEGRANTES                                                                                                                                                                                           |
-| • Javier Chacón• Nicolás Benito<br/>• Milagros Tejado<br/>• Carlos García                                                                                                                      |
-| TEMAS A TRATAR                                                                                                                                                                                        |
-| • Pulir los aspectos llevados a Jira<br/>• Ver si la especificación de tareas y subtareas creadas es correcta<br/>• Establecer las asignaciones de subtareas                                                    |
-| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                                                                  |
-| • Las subtareas se asignan en la planificación de los sprints. <br/>• Preguntar sobre los gráficos en la clase de teoría de mañana. <br/>• Criterios de aceptación en la wiki (consultar en la clase también).  |
-
-
 |                                                                                                  |
 | ------------------------------------------------------------------------------------------------ |
 | ACTA DE REUNIÓN                                                                                  |
