@@ -503,23 +503,19 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                                                                  |
 | • Las subtareas se asignan en la planificación de los sprints. <br/>• Preguntar sobre los gráficos en la clase de teoría de mañana. <br/>• Criterios de aceptación en la wiki (consultar en la clase también).  |
 
+<!--StartFragment-->
 
-|                                                                        |
-| ---------------------------------------------------------------------- |
-| ACTA DE REUNIÓN                                                        |
-| FECHA                                                                  |
-| 11/11/24 - 17:30                                                       |
-| INTEGRANTES                                                            |
-| - Javier Chacón
-
-- Milagros Tejado 
-
-- Carlos García
-
-- Nicolás Benito |
-| TEMAS A TRATAR                                                         |
-| * Comienzo del Sprint Planning                                         |
-| CONCLUSIONES/CORRECCIONES A REALIZAR                                   |
-|                                                                        |
+|                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                                               |
+| FECHA                                                                                                         |
+| 11/11/24 - 17:30                                                                                              |
+| INTEGRANTES                                                                                                   |
+| • Javier Chacón• Milagros Tejado • Carlos García• Nicolás Benito                                              |
+| TEMAS A TRATAR                                                                                                |
+| • Comienzo del Sprint Planning• Sprint review del segundo sprint. • Sprint retrospective del segundo sprint.  |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                          |
+|                                                                                                               |
 
 <!--EndFragment-->
+
