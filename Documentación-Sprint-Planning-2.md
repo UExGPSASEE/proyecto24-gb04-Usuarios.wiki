@@ -511,9 +511,9 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 | FECHA                                                                                                         |
 | 11/11/24 - 17:30                                                                                              |
 | INTEGRANTES                                                                                                   |
-| • Javier Chacón• Milagros Tejado • Carlos García• Nicolás Benito                                              |
+| • Javier Chacón<br/>• Milagros Tejado <br/>• Carlos García<br/>• Nicolás Benito                                              |
 | TEMAS A TRATAR                                                                                                |
-| • Comienzo del Sprint Planning• Sprint review del segundo sprint. • Sprint retrospective del segundo sprint.  |
+| • Comienzo del Sprint Planning<br/>• Sprint review del segundo sprint. <br/>• Sprint retrospective del segundo sprint.  |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                                          |
 |                                                                                                               |
 
