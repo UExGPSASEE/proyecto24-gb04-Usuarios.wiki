@@ -475,7 +475,7 @@ También hemos aprendido que una buena gestión de ramas y commits mejora la int
 | TEMAS A TRATAR                                                                                                |
 | • Comienzo del Sprint Planning<br/>• Sprint review del segundo sprint. <br/>• Sprint retrospective del segundo sprint.  |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                                          |
-|                                                                                                               |
+|  • Realizar el review y retrospective en comparación con otros sprints <br/>• Identificar en qué se ha mejorado y en qué se debería mejorar. <br/>• Identificar las tareas a realizar y asignar responsables.                                                                                                            |
 
 
 |                                                                                           |
@@ -486,11 +486,22 @@ También hemos aprendido que una buena gestión de ramas y commits mejora la int
 | INTEGRANTES                                                                               |
 | • Javier Chacón<br/>• Nicolás Benito<br/>• Milagros Tejado<br/>• Carlos García<br/>• Juan Manuel Mayo Beltrán |
 | TEMAS A TRATAR                                                                            |
-| • Crear HTML y CSS de todas las tareas                                                    |
+| • Crear HTML y CSS de todas las tareas <br/>• Comenzar a realizar la conexión con el frontend con el microservicio de videos.                                                   |
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
-| • Se han creado los HTML y CSS de todas las tareas.                                       |
+| • Preparar la conexión con el microservicio de usuarios.<br/>• Hacer los cambios necesarios en el servidor de la BD para la compatibilidad con microservicios.<br/>•Identificar las vistas necesarias para las recomendaciones
+
+|                                                                                           |
+| ----------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                           |
+| FECHA                                                                                     |
+| 15/11/24 - 17:30                                                                          |
+| INTEGRANTES                                                                               |
+| • Javier Chacón<br/>• Nicolás Benito<br/>• Milagros Tejado<br/>• Carlos García<br/>• Juan Manuel Mayo Beltrán |
+| TEMAS A TRATAR                                                                            |
+| • Arreglo de commits en el microservicio de videos.<br/>• Conexión con el frontend y el microservicio de videos.<br/>• Sprint review del tercer sprint. <br/>• Sprint retrospective del tercer sprint. |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
+| • Realizar los comits en el repositorio remoto de videos correctamente.<br/>• Comenzar la conexión con el nuevo microservicio implementado.<br/>• Realizar el review y retrospective en comparación con otros sprints.<br/>• Identificar en qué se ha mejorado y en qué se debería mejorar. 
 
 <!--EndFragment-->
 
 
-FALTA EN EL SPRINT 3:  LAS DEMÁS ACTAS DE REUNIÓN Y SPRINT REVIEW
