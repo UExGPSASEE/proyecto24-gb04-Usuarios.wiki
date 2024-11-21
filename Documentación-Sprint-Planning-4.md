@@ -232,5 +232,16 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
 | • Realizar los commits en el repositorio correctamente.<br/>• Realizar los cambios oportunos en el JIRA.<br/>•Identificar en qué se ha mejorado y en qué se debería mejorar. 
 
+|                                                                                           |
+| ----------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                           |
+| FECHA                                                                                     |
+| 21/11/24 - 16:00                                                                         |
+| INTEGRANTES                                                                               |
+| • Javier Chacón<br/>• Carlos García<br/>• Juan Manuel Mayo Beltrán |
+| TEMAS A TRATAR                                                                            |
+| • Conexión del Back-End con el Front-End de recomendaciones <br/>• Actualización de la wiki de GitHub.                                                |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
+| • Realizada la conexión de forma correcta<br/>• Cambios actualizados de la wiki. 
 
 FALTA EL SPRINT REVIEW Y EL RETROSPECTIVE
