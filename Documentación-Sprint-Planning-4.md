@@ -204,6 +204,33 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 
 <!--EndFragment-->
 
+## **Actas de reunión**
+<!--StartFragment-->
+
+|                                                                                                               |
+| ------------------------------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                                               |
+| FECHA                                                                                                         |
+| 18/11/24 - 17:30                                                                                              |
+| INTEGRANTES                                                                                                   |
+| • Javier Chacón<br/>• Milagros Tejado <br/>• Carlos García<br/>• Nicolás Benito<br/>• Juan Manuel Mayo Beltrán                    |
+| TEMAS A TRATAR                                                                                                |
+| • Comienzo del Sprint Planning 4<br/>• Planificación para terminar la documentación necesaria. <br/>• Realización del Deadline |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                          |
+|  • Realización de la planificación del cuarto Sprint. <br/>• Planificación de las tareas en función del día de entrega <br/>• Identificar aspectos que sería conveniente documentar junto a los sprints.                                                                                                           |
+
+
+|                                                                                           |
+| ----------------------------------------------------------------------------------------- |
+| ACTA DE REUNIÓN                                                                           |
+| FECHA                                                                                     |
+| 20/11/24 - 17:30                                                                          |
+| INTEGRANTES                                                                               |
+| • Javier Chacón<br/>• Nicolás Benito<br/>• Milagros Tejado<br/>• Carlos García<br/>• Juan Manuel Mayo Beltrán |
+| TEMAS A TRATAR                                                                            |
+| • Arreglo de commits. <br/>• Actualización de tareas del JIRA                                                 |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
+| • Realizar los commits en el repositorio correctamente.<br/>• Realizar los cambios oportunos en el JIRA.<br/>•Identificar en qué se ha mejorado y en qué se debería mejorar. 
 
 
 FALTA EL SPRINT REVIEW Y EL RETROSPECTIVE
