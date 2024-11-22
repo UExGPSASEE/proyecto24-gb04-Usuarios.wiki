@@ -244,4 +244,19 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 | CONCLUSIONES/CORRECCIONES A REALIZAR                                                      |
 | • Realizada la conexión de forma correcta<br/>• Cambios actualizados de la wiki. 
 
+<!--StartFragment-->
+
+|                                                                                                                                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| ACTA DE REUNIÓN                                                                                                                                        |
+| FECHA                                                                                                                                                  |
+| 22/11/24 - 16:00                                                                                                                                       |
+| INTEGRANTES                                                                                                                                            |
+| • Javier Chacón<br/>• Carlos García<br/>• Nicolás Benito Benito<br/>• Milagros Tejado<br/>• Juan Manuel Mayo Beltrán                                                       |
+| TEMAS A TRATAR                                                                                                                                         |
+| • Documentación. <br/>• Sprint planning y sprint review.<br/>• Código microservicios.                                                                            |
+| CONCLUSIONES/CORRECCIONES A REALIZAR                                                                                                                   |
+| • Revisar la documentación ya realizada. <br/>• Realizar el sprint planning y el sprint review del cuarto sprint. <br/>• Pulir el código de los microservicios.  |
+
+<!--EndFragment-->
 FALTA EL SPRINT REVIEW Y EL RETROSPECTIVE
