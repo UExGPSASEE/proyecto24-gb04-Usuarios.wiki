@@ -312,4 +312,3 @@ Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben s
 | • Revisar la documentación ya realizada. <br/>• Realizar el sprint planning y el sprint review del cuarto sprint. <br/>• Pulir el código de los microservicios.  |
 
 <!--EndFragment-->
-FALTA EL SPRINT REVIEW Y EL RETROSPECTIVE
