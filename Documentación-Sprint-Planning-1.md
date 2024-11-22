@@ -3,84 +3,89 @@ Implementar las funcionalidades básicas para el registro del usuario, la edici�
 
 ## **Especificaciones historias de usuario**
 
-* **HU1. Registro de usuario.** 
+<!--StartFragment-->
 
-**Descripción:** como usuario me gustaría poder registrarme para tener un perfil único que pueda personalizar.
+- **HU1. Registro de usuario.** 
 
-**Criterios de aceptación:**
+  - Descripción: como usuario me gustaría poder registrarme para tener un perfil único que pueda personalizar.
 
-1. El usuario debe poder registrarse en la página. 
-2. El usuario debe poder iniciar sesión con un correo electrónico y una contraseña.
- 
-**Puntos de historia o estimación:** 5 horas. 
+  - Criterios de aceptación: 
 
-**Desglose por tareas:**
+    - El usuario debe poder registrarse en la página. 
 
-**SB1-HU6.** Diseño del html correspondiente a la página de registro: 45 minutos. Asignación: Javier Chacón Milán. 
+    - El usuario debe poder iniciar sesión con un correo electrónico y una contraseña. 
 
-**SUB2-HU6.** Diseñar el código CSS asociado: 45 minutos. Asignación: Javier Chacón Milán. 
+  - Puntos de historia o estimación: 5 horas. 
 
-**SUB3-HU6.** Realizar las tareas de endpoint para seguir un perfil: 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
+  - Desglose por tareas: 
 
-**SUB4-HU6.** Crear la base de datos asociada: 45 minutos. Asignación: Juan Manuel Mayo Beltrán. 
+    - **SB1-HU6. Diseño del html correspondiente a la página de registro**: 45 minutos. Asignación: Javier Chacón Milán. 
 
-**SUB5-HU6.** Crear las tablas de la base de datos asociadas: 30 minutos. Asignación: Carlos García Sánchez. 
+    - **SUB2-HU6. Diseñar el código CSS asociado:** 45 minutos. Asignación: Javier Chacón Milán. 
 
-**SUB6-HU6.** Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido": 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
+    - **SUB3-HU6. Realizar las tareas de endpoint para seguir un perfil**: 1 hora. Asignación: Juan Manuel Mayo Beltrán. 
 
-* **H21. Editar Perfil.** 
+    - **SUB4-HU6. Crear la base de datos asociada:** 45 minutos. Asignación: Juan Manuel Mayo Beltrán. 
 
-**Descripción:** Como usuario me gustaría editar mi perfil.
+    - **SUB5-HU6. Crear las tablas de la base de datos asociadas:** 30 minutos. Asignación: Carlos García Sánchez. 
 
-**Criterios de aceptación:**
+    - **SUB6-HU6. Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido":** 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
 
-1. El usuario debe poder modificar los campos de su perfil (nombre, correo…). 
+- **H21. Editar Perfil.** 
 
-2. Deben poder validarse los datos modificados antes de guardarlos. 
+  - Descripción: Como usuario me gustaría editar mi perfil.
 
-3. El usuario debe poder confirmar los cambios antes de hacerlo.
- 
-**Puntos de historia o estimación:** 4 horas. 
+  - Criterios de aceptación: 
 
-**Desglose por tareas:**
+    - El usuario debe poder modificar los campos de su perfil (nombre, correo…). 
 
-**SB1-HU21.** Diseño del html correspondiente: 30 minutos. Asignación: Carlos García Sánchez. 
+    - Deben poder validarse los datos modificados antes de guardarlos. 
 
-**SUB2-HU21.** Diseñar el código CSS asociado: 30 minutos. Asignación: Carlos García Sánchez. 
+    - El usuario debe poder confirmar los cambios antes de hacerlo. 
 
-**SUB3-HU21.** Implementar validaciones en el front-end (Java): 45 minutos. Asignación: Javier Chacón Milán. 
- 
-**SUB4-HU21.** Crear/Modificar la API para actualizar los datos del perfil (Back-end): 30 minutos. Asignación: Juan Manuel Mayo Beltrán. 
+  - Puntos de historia o estimación: 4 horas. 
 
-**SUB5-HU21.** Gestionar la subida de imagen de perfil (Back-end): 30 minutos. Asignación: Nicolás Benito Benito. 
+  - Desglose por tareas: 
 
-**SUB6-HU21.** Conectar el Front-end con el Back-end: 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
+    - **SB1-HU21. Diseño del html correspondiente**: 30 minutos. Asignación: Carlos García Sánchez. 
 
-* **HU6. Seguir perfiles.**
+    - **SUB2-HU21. Diseñar el código CSS asociado:** 30 minutos. Asignación: Carlos García Sánchez. 
 
-**Descripción:** Como usuario me gustaría seguir a otros perfiles para visualizar diferentes tipos de contenido.
+    - **SUB3-HU21. Implementar validaciones en el front-end (Java):** 45 minutos. Asignación: Javier Chacón Milán.  
 
-**Criterios de aceptación:**
+    - **SUB4-HU21. Crear/Modificar la API para actualizar los datos del perfil (Back-end):** 30 minutos. Asignación: Juan Manuel Mayo Beltrán. 
 
-1. El usuario debe poder ver un botón que permita seguir o dejar de seguir a otro perfil.
- 
-2. Al pulsar “seguir” o “dejar de seguir”, el estado debe actualizarse en tiempo real, mostrando “siguiendo” o “seguir”.
-  
-**Puntos de historia o estimación:** 5 horas. 
+    - **SUB5-HU21.Gestionar la subida de imagen de perfil (Back-end):** 30 minutos. Asignación: Nicolás Benito Benito. 
 
-**Desglose por tareas:**
+    - **SUB6-HU21. Conectar el Front-end con el Back-end:** 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
 
-**SUB1-HU6.** Crear el código HTML para la funcionalidad de seguir un perfil: 30 minutos. Asignación: Nicolás Benito Benito. 
+- **HU6. Seguir perfiles.** 
 
-**SUB2-HU6.** Diseñar el código CSS asociado: 30 minutos. Asignación: Nicolás Benito Benito. 
+  - Descripción: Como usuario me gustaría seguir a otros perfiles para visualizar diferentes tipos de contenido.
 
-**SUB3-HU6.** Realizar las tareas de endpoint para seguir un perfil: 1 hora. Asignación: Javier Chacón Milán. 
- 
-**SUB4-HU6.** Crear la base de datos asociada.: 30 minutos. Asignación: Carlos García Sánchez.
+  - Criterios de aceptación: 
 
-**SUB5-HU6.** Crear las tablas de la base de datos asociadas: 30 minutos. Asignación: Carlos García Sánchez.
+    - El usuario debe poder ver un botón que permita seguir o dejar de seguir a otro perfil. 
 
-**SUB6-HU6**. Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido": 2 horas. Asignación: Juan Manuel Mayo Beltrán.
+    - Al pulsar “seguir” o “dejar de seguir”, el estado debe actualizarse en tiempo real, mostrando “siguiendo” o “seguir”.  
+
+  - Puntos de historia o estimación: 5 horas. 
+
+  - Desglose por tareas: 
+
+    - **SUB1-HU6. Crear el código HTML para la funcionalidad de seguir un perfil**: 30 minutos. Asignación: Nicolás Benito Benito. 
+
+    - **SUB2-HU6. Diseñar el código CSS asociado:** 30 minutos. Asignación: Nicolás Benito Benito. 
+
+    - **SUB3-HU6. Realizar las tareas de endpoint para seguir un perfil:** 1 hora. Asignación: Javier Chacón Milán.  
+
+    - **SUB4-HU6. Crear la base de datos asociada.:** 30 minutos. Asignación: Carlos García Sánchez.
+
+    - **SUB5-HU6. Crear las tablas de la base de datos asociadas:** 30 minutos. Asignación: Carlos García Sánchez.
+
+    - **SUB6-HU6. Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido":** 2 horas. Asignación: Juan Manuel Mayo Beltrán. 
+
+<!--EndFragment-->
 
 ## Estimación del trabajo
 
