@@ -132,36 +132,43 @@ La suma de todas las estimaciones de esfuerzo dan un total de 18 horas y la suma
 
 ## **Definición del Criterio de Hecho**
 
-Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben seguir los siguientes criterios de aceptación:
+<!--StartFragment-->
 
-**HU1. Registro de usuario**
+Para definir el Criterio de Hecho (DoD) para cada historia de usuario se deben seguir estos criterios de aceptación.
 
--Validación de datos de usuario y manejo de errores implementados.
+1. **HU1. Registro de usuario** 
 
--Código revisado y aprobado en la revisión de pares.
+   - Pruebas unitarias y de integración realizadas y aprobadas.
 
--Documentación actualizada sobre el proceso de registro de usuario.
+   - Validación de datos de usuario y manejo de errores implementados.
 
--Demostración de la funcionalidad en el entorno de pruebas.
+   - Código revisado y aprobado en la revisión de pares.
 
-**HU21. Editar perfil** 
+   - Documentación actualizada sobre el proceso de registro de usuario.
 
+   - Demostración de la funcionalidad en el entorno de pruebas.
 
--Revisión de código completada y retroalimentación implementada.
+2. **HU21. Editar perfil** 
 
--Documentación técnica sobre los cambios realizados en la edición del perfil.
+   - Pruebas unitarias para cada campo editable del perfil.
 
-**HU6. Seguir perfiles** 
+   - Pruebas de regresión para asegurar que otros componentes no se vean afectados.
 
--Validación de la funcionalidad de "seguir" y "dejar de seguir" perfiles, con pruebas unitarias.
+   - Revisión de código completada y retroalimentación implementada.
 
--Código revisado y comentarios pertinentes añadidos.
+   - Documentación técnica sobre los cambios realizados en la edición del perfil.
 
--Documentación sobre el comportamiento esperado.
+3. **HU6. Seguir perfiles** 
 
--Pruebas de aceptación de usuario completadas y aprobadas.
+   - Validación de la funcionalidad de "seguir" y "dejar de seguir" perfiles, con pruebas unitarias.
 
+   - Código revisado y comentarios pertinentes añadidos.
 
+   - Documentación sobre el comportamiento esperado.
+
+   - Pruebas de aceptación de usuario completadas y aprobadas.
+
+<!--EndFragment-->
 
 ## **Sprint Planning**
 
