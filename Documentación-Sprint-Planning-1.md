@@ -3,7 +3,7 @@ Implementar las funcionalidades básicas para el registro del usuario, la edici�
 
 ## **Especificaciones historias de usuario**
 
-* ### HU1. Registro de usuario. 
+**HU1. Registro de usuario.** 
 
 **Descripción:** como usuario me gustaría poder registrarme para tener un perfil único que pueda personalizar.
 
@@ -28,7 +28,7 @@ Implementar las funcionalidades básicas para el registro del usuario, la edici�
 
 **SUB6-HU6.** Añadir la lógica del backend para actualizar el estado de "seguido" a "no seguido": 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
 
-* ### **H21. Editar Perfil.** 
+* **H21. Editar Perfil.** 
 
 **Descripción:** Como usuario me gustaría editar mi perfil.
 
@@ -56,7 +56,7 @@ Implementar las funcionalidades básicas para el registro del usuario, la edici�
 
 **SUB6-HU21.** Conectar el Front-end con el Back-end: 1 hora y 15 minutos. Asignación: Nicolás Benito Benito. 
 
-* ### **HU6. Seguir perfiles.**
+**HU6. Seguir perfiles.**
 
 **Descripción:** Como usuario me gustaría seguir a otros perfiles para visualizar diferentes tipos de contenido.
 
